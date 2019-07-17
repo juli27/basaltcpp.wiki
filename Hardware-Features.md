@@ -12,30 +12,29 @@
 * Memory: 128MB - 1024MB
 
 ### ATI Radeon HD 3000 series
-* D3D FL: 10_1
-* D3D SM: 4.1
+* D3D: 10.1; 10_0
+* D3D SM: 4.0
 * OpenGL: 3.3
 * Memory: 256MB - 1024MB
-* Note: Radeon HD 3410 only supports D3D FL 10_0
 
 ### ATI Radeon HD 4000 series
-* D3D FL: 10_1
+* D3D: 10.1; 10_1
 * D3D SM: 4.1
 * OpenGL: 3.3
 * OpenCL: 1.1
 * Memory: 256MB - 2048MB
 
 ### ATI Radeon HD 5000 series
-* D3D FL: 11_0
+* D3D: 11.2; 11_0
 * D3D SM: 5.0
-* OpenGL: 4.5
+* OpenGL: 4.4
 * OpenCL: 1.2
 * Memory: 512MB - 4096MB
 
 ### AMD Radeon HD 6000 series
-* D3D FL: 11_0
+* D3D: 11.2; 11_0
 * D3D SM: 5.0
-* OpenGL: 4.5
+* OpenGL: 4.4
 * OpenCL: 1.2
 * Memory: 512MB - 4096MB
 
