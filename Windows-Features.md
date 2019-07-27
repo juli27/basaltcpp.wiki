@@ -45,6 +45,7 @@
 * DWM composition is always enabled
 * XInput 1.4
 * DirectComposition
+* Pointer Input
 
 ## Windows 8.1
 * Per monitor (v1) dpi aware
