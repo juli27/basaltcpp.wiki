@@ -99,8 +99,52 @@ Only GCN 4 cards (540+)
 * Memory: 8GB
 
 ## Nvidia
-### Nvidia GeForce 6 series
-* D3D FL: 9_3
-* D3D SM: 3.0
-* OpenGL: 2.1
-* Memory: 128MB - 512MB
+### Nvidia GeForce 600 series
+Only Kepler cards (GT 630 Rev.2+)
+* D3D: 12.0; 11_0
+* D3D SM: 5.1
+* OpenGL: 4.6
+* OpenCL: 1.2
+* Vulkan: 1.1
+* Memory: 512MB - 4096MB
+
+### Nvidia GeForce 700 series
+Only Kepler and Maxwell cards
+* D3D: 12.0; 11_0
+* D3D SM: 5.1
+* OpenGL: 4.6
+* OpenCL: 1.2
+* Vulkan: 1.1
+* Memory: 1GB - 12GB
+
+### Nvidia GeForce 900 series
+* D3D: 12.0; 12_1
+* D3D SM: 6.4
+* OpenGL: 4.6
+* OpenCL: 1.2
+* Vulkan: 1.1
+* Memory: 2GB - 12GB
+
+### Nvidia GeForce 10 series
+* D3D: 12.0; 12_1
+* D3D SM: 6.4
+* OpenGL: 4.6
+* OpenCL: 1.2
+* Vulkan: 1.1
+* Memory: 2GB - 12GB
+
+### Nvidia GeForce 16 series
+* D3D: 12.0; 12_1
+* D3D SM: 6.4
+* OpenGL: 4.6
+* OpenCL: 1.2
+* Vulkan: 1.1
+* Memory: 4GB - 6GB
+
+### Nvidia GeForce 20 series
+* D3D: 12.0; 12_1
+* D3D SM: 6.4
+* OpenGL: 4.6
+* OpenCL: 1.2
+* Vulkan: 1.1
+* Memory: 6GB - 24GB
