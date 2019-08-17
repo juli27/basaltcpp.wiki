@@ -62,6 +62,7 @@
 
 ## Windows 10 1511 TH2 November Update (Build 10586)
 * Direct3D 11.4
+* IsWow64Process2
 
 ## Windows 10 1607 RS1 Anniversary Update (Build 14393)
 * DXGI 1.5
