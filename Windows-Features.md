@@ -6,6 +6,7 @@
 * XInput 9.1.0 (1.3 when using the dll from the DX SDK)
 * Microsoft Media Foundation (replaces DirectShow)
 * Windows Imaging Component
+* horizontal mouse wheel
 
 ## Windows Vista SP1
 * Direct3D 10.1
