@@ -47,6 +47,7 @@
 * XInput 1.4
 * DirectComposition
 * Pointer Input
+* Direct flip presentation mode (no API) [[1]][Ref1]
 
 ## Windows 8.1
 * Per monitor (v1) dpi aware
@@ -54,12 +55,15 @@
 * Direct3D 11.2
 * Direct2D 1.2
 * improved WARP (11.1)
+* Independent flip presentation mode (no API) [[1]][Ref1]
+* Waitable object swap chain [[1]][Ref1]
 
 ## Windows 10 1507 TH1 (Build 10240)
 * DXGI 1.4
 * Direct3D 11.3
 * Direct3D 12
 * Direct2D 1.3
+* Immediate independent flip presentation mode (D3D12 only) [[1]][Ref1]
 
 ## Windows 10 1511 TH2 November Update (Build 10586)
 * Direct3D 11.4
@@ -76,3 +80,5 @@
 
 ## Windows 10 1709 RS3 Fall Creators Update (Build 16299)
 * Desktop ARM64 support (UWP + Win32)
+
+[Ref1]: https://www.youtube.com/watch?v=E3wTajGZOsA
