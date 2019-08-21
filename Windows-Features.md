@@ -24,7 +24,7 @@
 * Direct3D 9Ex Flip model
 
 ## Windows 7 SP1
-* AVX instructions
+* AVX instructions (XState API)
 
 ## Windows 7 SP1 with Platform Update
 * Direct2D 1.1
