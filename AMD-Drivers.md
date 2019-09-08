@@ -1,5 +1,3 @@
-More info at guru3d
-
 ### 12.3
 * Full support for the Radeon HD 7900/7800/7700 series
 * Supports Windows Vista and 7
@@ -75,3 +73,9 @@ More info at guru3d
 * VK_AMD_display_native_hdr
 * VK_EXT_separate_stencil_usage
 * VK_KHR_uniform_buffer_standard_layout
+
+### 19.9.1 (2019-09-04)
+* VK_AMD_device_coherent_memory
+* VK_EXT_calibrated_timestamps
+* VK_EXT_line_rasterization
+* VK_EXT_shader_demote_to_helper_invocation
