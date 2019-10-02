@@ -48,6 +48,7 @@
 * DirectComposition
 * Pointer Input
 * Direct flip presentation mode (no API) [[1]][Ref1]
+* DX HRESULTs supported by FormatMessage
 
 ## Windows 8.1
 * Per monitor (v1) dpi aware
