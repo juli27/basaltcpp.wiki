@@ -78,6 +78,7 @@
 * Per monitor (v2) dpi aware
 * Direct3D 11.4 Update
 * Direct2D 1.5
+* ICU C-API
 
 ## Windows 10 1709 RS3 Fall Creators Update (Build 16299)
 * Desktop ARM64 support (UWP + Win32)
