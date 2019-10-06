@@ -79,3 +79,7 @@
 * VK_EXT_calibrated_timestamps
 * VK_EXT_line_rasterization
 * VK_EXT_shader_demote_to_helper_invocation
+
+### 19.9.3 (2019-09-30)
+* GL_EXT_texture_sRGB_R8 (might be available in earlier versions)
+* GL_EXT_texture_sRGB_RG8 (might be available in earlier versions)
