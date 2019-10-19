@@ -31,6 +31,10 @@
 * VK_EXT_separate_stencil_usage
 * VK_KHR_uniform_buffer_standard_layout
 
-###  26.20.100.7212 (2019-09-25)
+### 26.20.100.7212 (2019-09-25)
 * VK_KHR_imageless_framebuffer
 * VK_EXT_memory_budget
+
+### 26.20.100.7323 (2019-10-18)
+* VK_EXT_shader_demote_to_helper_invocation
+* VK_KHR_buffer_device_address
