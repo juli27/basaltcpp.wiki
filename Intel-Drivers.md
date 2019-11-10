@@ -38,3 +38,6 @@
 ### 26.20.100.7323 (2019-10-18)
 * VK_EXT_shader_demote_to_helper_invocation
 * VK_KHR_buffer_device_address
+
+### 26.20.100.7372 (2019-10-30)
+* VK_EXT_subgroup_size_control
