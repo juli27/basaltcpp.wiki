@@ -91,3 +91,9 @@
 * VK_KHR_pipeline_executable_properties
 * VK_KHR_spirv_1_4
 * VK_EXT_subgroup_size_control
+
+### 19.12.3 (2019-12-18)
+* VK_KHR_shader_float_controls
+* VK_KHR_separate_depth_stencil_layouts
+* VK_EXT_tooling_info
+* VK_EXT_pipeline_creation_feedback
