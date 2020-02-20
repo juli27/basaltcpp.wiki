@@ -41,3 +41,13 @@
 
 ### 26.20.100.7372 (2019-10-30)
 * VK_EXT_subgroup_size_control
+
+### 26.20.100.7584 (2019-12-11)
+* VK_KHR_SHADER_FLOAT_CONTROLS
+* VK_KHR_SPIRV_1_4
+* VK_KHR_separate_depth_stencil_layouts
+* VK_EXT_FULL_SCREEN_EXCLUSIVE
+* VK_NV_device_diagnostic_checkpoints
+
+### 26.20.100.7755 (2020-01-16)
+* Vulkan 1.2
