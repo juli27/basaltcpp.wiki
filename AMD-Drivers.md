@@ -97,3 +97,6 @@
 * VK_KHR_separate_depth_stencil_layouts
 * VK_EXT_tooling_info
 * VK_EXT_pipeline_creation_feedback
+
+### 20.01.2
+* Vulkan 1.2
