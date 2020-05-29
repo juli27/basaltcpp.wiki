@@ -1,3 +1,21 @@
+# August 2007
+* Direct3D 10.1 Tech Preview
+* XAudio2 Beta: New Cross-Platform Audio API
+* GDFTrace Tool
+* New Sample XAudio2BasicSound
+* Updated Sample ContentStreaming
+
+# November 2007
+* XAudio2 Beta Improvements
+  * XAPO
+  * ADPCM
+* New Samples
+  * AdvancedParticles
+  * GPUBoids
+  * NBodyGravity
+  * XAudio2BasicSound
+  * XAudio2Sound3D
+
 # March 2008
 * Direct3D 10.1 RTM
 * XAudio2 and XACT3 RTM
