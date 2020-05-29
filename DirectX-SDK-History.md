@@ -1,3 +1,60 @@
+# August 2005
+* 
+
+# October 2005
+* XInput
+
+# December 2005
+* Direct3D 10 Technology Preview
+* New Sample: HDRDemo
+
+# February 2006
+* Direct3D 10 Technology Preview update
+* New Sample: MotionBlur10
+* New Tutorial: D3D10: 14
+
+# April 2006
+* Direct3D 10 Technology Preview update
+* New Samples
+  * ParallaxOcclusionMapping
+  * MultiStreamRender
+* XInput 1.1
+
+# June 2006
+* Direct3D 10 Technology Preview update
+* New Sample: SoftParticles
+
+# August 2006
+* Direct3D 10 Technology Preview update
+* New Sample: Skinning10
+
+# October 2006
+* XInput 1.3
+
+# December 2006
+* Direct3D 10 RTM
+* New Samples
+  * ContentStreaming
+  * CoreDetection
+  * XACTCodeDriven
+* Updated Sample: GameUXInstallHelper
+
+# February 2007
+* New Samples
+  * DDSWithoutD3DX
+  * MultiMon10
+
+# April 2007
+* New Sample: Effect Pools
+
+# June 2007
+* Direct3D9Ex headers
+* DXUT with D3D9 and D3D10 support
+* New Samples
+  * Advanced Shader Authoring Workshop GDC 2007
+  * Performance Workshop GDC 2007
+  * ParentalControlTimeLimits
+
 # August 2007
 * Direct3D 10.1 Tech Preview
 * XAudio2 Beta: New Cross-Platform Audio API
