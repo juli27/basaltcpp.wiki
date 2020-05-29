@@ -1,3 +1,26 @@
+# August 2009
+* D3D11 RTM (+ DXGI 1.1, D2D, DirectWrite)
+* Effects 11
+* Direct3D Compute Shader Extensions (D3DCSX)
+* New Samples
+  * Basic Samples (BasicHLSL11, EmptyProject11, SimpleSample11)
+  * Shadow Techniques (CascadedShadowMaps11, ContactHardeningShadows11, VarianceShadows11)
+  * Compute Shader (BasicCompute11, ComputeShaderSort11, NBodyGravityCS11, OIT11)
+  * Tessellation (DetailTessellation11, PNTriangles11, SimpleBezier11)
+  * BC6H/BC7 Texture Compression (BC6HBC7EncoderDecoder11)
+  * DDS File Format (DDSWithoutD3DX11)
+  * Direct3D 10.1 (HDAO10.1, TransparencyAA10.1)
+  * Windows 7 Touch Messages (WindowsTouch)
+  * Games for Windows Showcase S.6 (Direct3D 10 Sample) (10BitScanout10)
+* Update Samples
+  * DDSWithoutD3DX
+* Games for Windows Technical and Test Requirements Update
+* XNA Test Case Tool Update 
+* XNAMath 2.01
+* DirectX SDK Utilities Updates
+  * texconv10 replaced by texconvex
+  * DXERR9 removed in favor of DXERR
+
 # February 2010
 * Updated PIX
   * Improved D3D11 support
