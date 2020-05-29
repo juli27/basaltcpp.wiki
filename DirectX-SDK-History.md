@@ -1,3 +1,53 @@
+# March 2008
+* Direct3D 10.1 RTM
+* XAudio2 and XACT3 RTM
+* xWMA Decoding in XAudio2 and XACT3
+  * WMAEncode tool
+* New Samples
+  * PIX Game Debugging
+  * ProceduralMaterials
+  * SubD10
+  * VideoMemory
+* Updated Samples
+  * All audio samples using XACT and DirectSound have been updated to use XACT3 and XAudio2
+* Removed DirectSound Samples
+
+# June 2008
+* xAPO Effects Library
+* New Samples
+  * XAudio2CustomAPO
+  * Autorun
+
+# August 2008
+* Notch Filter Added to XAudio2
+* Echo Effect Added to XAPO Effects Library
+* Games for Windows Branding Tool
+* New Samples
+  * DepthOfField10.1
+  * RaycastTerrain
+
+# November 2008
+* Direct3D 11 Technical Preview
+* 4 New Samples for D3D11 (Tessellation, compute shaders, multithreaded rendering, dynamic shader linkage)
+* Updated PIX
+  * basic stream and single frame capture for D3D11
+* XACT3 support for the same xWMA bitrates as XAudio2
+* Updated XAudio2 Sound3D sample
+
+# March 2009
+* Technical Previews of Direct2D, DirectWrite, and DXGI 1.1
+* Added XNA Math
+* Audio Improvements
+  * improvements to XAudio2, xAPO, and xWMA
+* Updated PIX
+  * support for Windows 7, DXGI 1.1 and WARP
+* XNA Testing Tool as a replacement for XNA Banding Tool
+* New Samples
+  * XNAMath (Collision)
+  * (Samples Content Exporter)
+* Updated Samples
+  * MeshFromOBJ10 (support for WARP)
+
 # August 2009
 * D3D11 RTM (+ DXGI 1.1, D2D, DirectWrite)
 * Effects 11
