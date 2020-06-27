@@ -51,3 +51,11 @@
 
 ### 26.20.100.7755 (2020-01-16)
 * Vulkan 1.2
+
+### 26.20.100.8141 (2020-04-27)
+* OneAPI Level Zero Runtime
+
+### 27.20.100.8190 (2020-05-07)
+* Support for Windows 10 May 2020 Update
+  * Dolby Vision
+  * DirectX 12 SM 6.5 on 7th Gen or higher (Intel HD 610 or higher)
