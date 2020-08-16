@@ -22,6 +22,7 @@
 ## Windows 7
 * Touch Input
 * Direct3D 9Ex Flip model
+* PowerSetRequest (https://docs.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-powersetrequest)
 
 ## Windows 7 SP1
 * AVX instructions (XState API)
