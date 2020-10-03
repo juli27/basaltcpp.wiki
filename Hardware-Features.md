@@ -1,42 +1,20 @@
 ## ATI/AMD
-### ATI Radeon X1000 series
-* D3D FL: 9_3
-* D3D SM: 3.0
-* OpenGL: 2.0
-* Memory: 128MB - 512MB
+Architecture | Direct3D | Direct3D Shader Model | OpenGL | OpenCL | Vulkan | Min. Memory | Used | Supported
+-------------|----------|-----------------------|--------|--------|--------|-------------|------|----------
+R500 Fudo | 9.0c (9_3) | 3.0 | 2.0 | n/a | n/a | 64 MiB | 2005 - 2007 | ❌
+TeraScale (a) | 10.0 (10_0) | 4.0 | 3.3 | n/a | n/a | 256 MiB | 2007 - 2009 | ❌
+TeraScale (b) | 10.1 (10_1) | 4.1 | 3.3 | n/a | n/a | 256 MiB | 2007 - 2011 | ❌
+TeraScale (c) | 10.1 (10_1) | 4.1 | 3.3 | 1.1 | n/a | 256 MiB | 2008 - 2012 | ❌
+TeraScale 2 | 11.2 (11_0) | 5.0 | 4.4 | 1.2 | n/a | 512 MiB | 2009 - 2015 | ❌
+TeraScale 3 | 11.2 (11_0) | 5.0 | 4.4 | 1.2 | n/a | 1 GiB | 2010 - 2013 | ❌
 
-### ATI Radeon HD 2000 series
-* D3D FL: 10_0
-* D3D SM: 4.0
-* OpenGL: 3.3
-* Memory: 128MB - 1024MB
-
-### ATI Radeon HD 3000 series
-* D3D: 10.1; 10_0
-* D3D SM: 4.0
-* OpenGL: 3.3
-* Memory: 256MB - 1024MB
-
-### ATI Radeon HD 4000 series
-* D3D: 10.1; 10_1
-* D3D SM: 4.1
-* OpenGL: 3.3
-* OpenCL: 1.1
-* Memory: 256MB - 2048MB
-
-### ATI Radeon HD 5000 series
-* D3D: 11.2; 11_0
-* D3D SM: 5.0
-* OpenGL: 4.4
-* OpenCL: 1.2
-* Memory: 512MB - 4096MB
-
-### AMD Radeon HD 6000 series
-* D3D: 11.2; 11_0
-* D3D SM: 5.0
-* OpenGL: 4.4
-* OpenCL: 1.2
-* Memory: 512MB - 4096MB
+* TeraScale (a): **ATI**: R600, RV610, RV630, M72, M74, M76
+* TeraScale (b): **ATI**: R680, RV620, RV635, RV670, M82, M86, M88; **AMD**: RV670
+* TeraScale (c): **ATI**: R700, RV710, RV711, RV730, RV740, RV770, RV790, M92, M96, M97, M98; **AMD**: RV711, RV770
+* TeraScale 2: **ATI**: Broadway, Cedar, Cypress, Hemlock, Juniper, Madison, Park, Pinewood, Redwood, Turks;
+               **AMD**: Barts, Blackcomb, Broadway, Caicos, Capilano, Cedar, Cypress, Granville, Juniper, Latte, Lexington,
+                        Loveland, Onega, Park, Pinewood, Redwood, Robson, Seymour, Sumo, SuperSumo, Thames, Turks, Whistler
+* TeraScale 3: Antilles, Cayman, Devastator, Devastator Lite, Scrapper, Scrapper Lite
 
 ### AMD Radeon HD 7000 series
 Only GCN cards (Radeon HD 7730+)
