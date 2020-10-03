@@ -11,10 +11,12 @@
 * (2005-10-05) ATI Radeon X1000 series
 * (2006-07-02) OpenGL 2.1
 * (2007-01-30) Windows Vista
+* (2007-02-08) EGL 1.3
 * (2007-03-??) OpenGL ES 2.0
 * (2007-06-28) ATI Radeon HD 2000 series
 * (2007-11-19) ATI Radeon HD 3000 series
 * (2008-03-18) Windows Vista SP1
+* (2008-05-29) EGL 1.4
 * (2008-06-25) ATI Radeon HD 4000 series
 * (2008-08-11) OpenGL 3.0
 * (2009-03-24) OpenGL 3.1
@@ -32,20 +34,21 @@
 * (2012-01-09) AMD Radeon HD 7000 series
 * (2012-03-22) Nvidia GeForce 600 series
 * (2012-08-06) OpenGL 4.3
-* (2012-08-??) OpenGL ES 3.0
+* (2012-08-06) OpenGL ES 3.0
 * (2012-10-26) Windows 8
 * (2013-02-19) Nvidia GeForce 700 series
 * (2013-02-26) Windows 7 SP1 Platform Update
 * (2013-07-22) OpenGL 4.4
 * (2013-10-08) AMD Radeon Rx 200 series
 * (2013-10-17) Windows 8.1
-* (2014-03-??) OpenGL ES 3.1
+* (2014-03-14) EGL 1.5
+* (2014-03-17) OpenGL ES 3.1
 * (2014-04-08) Windows 8.1 Update
 * (2014-08-11) OpenGL 4.5
 * (2014-09-18) Nvidia GeForce 900 series
 * (2015-06-16) AMD Radeon Rx 300 series
 * (2015-07-29) Windows 10 TH1 1507
-* (2015-08-??) OpenGL ES 3.2
+* (2015-08-10) OpenGL ES 3.2
 * (2015-11-10) Windows 10 TH2 1511
 * (2016-02-16) Vulkan 1.0
 * (2016-05-27) Nvidia GeForce 10 series
@@ -63,3 +66,5 @@
 * (2019-02-22) Nvidia GeForce 16 series
 * (2019-05-21) Windows 10 19H1 1903
 * (2019-07-07) AMD Radeon RX 5000 series
+* (2019-11-12) Windows 10 19H2 1909
+* (2020-05-27) Windows 10 20H1 2004
