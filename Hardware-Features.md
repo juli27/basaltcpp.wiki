@@ -1,12 +1,15 @@
 ## ATI/AMD
-Architecture | Direct3D | Direct3D Shader Model | OpenGL | OpenCL | Vulkan | Min. Memory | Used | Supported
--------------|----------|-----------------------|--------|--------|--------|-------------|------|----------
+Architecture | Direct3D | Direct3D Shader Model | OpenGL | OpenCL | Vulkan | Min. Memory | Used | Supported by AMD
+-------------|----------|-----------------------|--------|--------|--------|-------------|------|-----------------
 R500 Fudo | 9.0c (9_3) | 3.0 | 2.0 | n/a | n/a | 64 MiB | 2005 - 2007 | ❌
 TeraScale (a) | 10.0 (10_0) | 4.0 | 3.3 | n/a | n/a | 256 MiB | 2007 - 2009 | ❌
 TeraScale (b) | 10.1 (10_1) | 4.1 | 3.3 | n/a | n/a | 256 MiB | 2007 - 2011 | ❌
 TeraScale (c) | 10.1 (10_1) | 4.1 | 3.3 | 1.1 | n/a | 256 MiB | 2008 - 2012 | ❌
 TeraScale 2 | 11.2 (11_0) | 5.0 | 4.4 | 1.2 | n/a | 512 MiB | 2009 - 2015 | ❌
 TeraScale 3 | 11.2 (11_0) | 5.0 | 4.4 | 1.2 | n/a | 1 GiB | 2010 - 2013 | ❌
+GCN 1.0 | 12.0 (11_1) | 5.1 | 4.6 | 1.2 | 1.2 | 1 GiB | 2011 - 2019 | ✔️
+GCN 2.0 | 12.0 (12_0) | 6.3 | 4.6 | 2.0 | 1.2 | 1 GiB | 2013 - 2016 | ✔️
+GCN 3.0 | 12.0 (12_0) | 6.3 | 4.6 | 2.0 | 1.2 | 1 GiB | 2014 - 2019 | ✔️
 
 * TeraScale (a): **ATI**: R600, RV610, RV630, M72, M74, M76
 * TeraScale (b): **ATI**: R680, RV620, RV635, RV670, M82, M86, M88; **AMD**: RV670
@@ -15,32 +18,10 @@ TeraScale 3 | 11.2 (11_0) | 5.0 | 4.4 | 1.2 | n/a | 1 GiB | 2010 - 2013 | ❌
                **AMD**: Barts, Blackcomb, Broadway, Caicos, Capilano, Cedar, Cypress, Granville, Juniper, Latte, Lexington,
                         Loveland, Onega, Park, Pinewood, Redwood, Robson, Seymour, Sumo, SuperSumo, Thames, Turks, Whistler
 * TeraScale 3: Antilles, Cayman, Devastator, Devastator Lite, Scrapper, Scrapper Lite
-
-### AMD Radeon HD 7000 series
-Only GCN cards (Radeon HD 7730+)
-* D3D: 12.0; 11_1, 12_0 (7790)
-* D3D SM: 5.1, 6.3 (7790)
-* OpenGL: 4.6
-* OpenCL: 1.2, 2.0 (7790)
-* Vulkan: 1.0, 1.1 (7790)
-* Memory: 1GB - 6GB
-
-### AMD Radeon Rx 200 series
-Only GCN cards (Radeon R5 240+)
-* D3D: 12.0; 11_1, 12_0 (GCN 2+)
-* D3D SM: 5.1, 6.3 (GCN 2+)
-* OpenGL: 4.6
-* OpenCL: 1.2, 2.0 (GCN 2+)
-* Vulkan: 1.0, 1.1 (GCN 2+)
-* Memory: 1GB - 8GB
-
-### AMD Radeon Rx 300 series
-* D3D: 12.0; 11_1, 12_0 (GCN 2+)
-* D3D SM: 5.1, 6.3 (GCN 2+)
-* OpenGL: 4.6
-* OpenCL: 1.2, 2.0 (GCN 2+)
-* Vulkan: 1.0, 1.1 (GCN 2+)
-* Memory: 1GB - 8GB
+* GCN 1.0: Banks, Cape Verde, Chelsea, Curacao, Exo, Heathrow, Hainan, Jet, Litho, Malta, Mars, Neptune, New Zealand,
+           Oland, Opal, Pitcairn, Sun, Tahiti, Trinidad, Tropo, Venus, Wimbledon
+* GCN 2.0: Beema, Bonaire, Emerald, Grenada, Hawaii, Kalindi, Saturn, Spectre, Spectre Lite, Spectre SL, Strato, Tobago, Vesuvius
+* GCN 3.0: Amethyst, Antigua, Capsaicin, Fiji, Meso, Polaris 24, Stoney, Tonga, Topaz, Wani, Weston
 
 ### AMD Radeon RX 400 series
 Only GCN 4 cards (460+)
@@ -77,8 +58,8 @@ Only GCN 4 cards (540+)
 * Memory: 8GB
 
 ## Nvidia
-Architecture | Direct3D | Direct3D Shader Model | OpenGL | OpenCL | Vulkan | Min. Memory | Used | Supported
--------------|----------|-----------------------|--------|--------|--------|-------------|------|----------
+Architecture | Direct3D | Direct3D Shader Model | OpenGL | OpenCL | Vulkan | Min. Memory | Used | Supported by nVidia
+-------------|----------|-----------------------|--------|--------|--------|-------------|------|--------------------
 Fermi | 12.0 (11_0) | 5.1 | 4.6 | 1.1 | n/a | 512 MiB | 2010 - 2015 | ❌
 Kepler | 12.0 (11_0) | 5.1 | 4.6 | 1.2 | 1.1 | 1 GiB | 2012 - 2015 | desktop: ✔️ mobile: ❌
 Kepler (GK110B) | 12.0 (11_1) | 5.1 | 4.6 | 1.2 | 1.1 | 3 GiB | 2013 - 2014 | ✔️
