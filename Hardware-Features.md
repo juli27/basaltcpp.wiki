@@ -11,6 +11,7 @@ GCN 1.0 | 12.0 (11_1) | 5.1 | 4.6 | 1.2 | 1.2 | 1 GiB | 2011 - 2019 | ✔️
 GCN 2.0 | 12.0 (12_0) | 6.3 | 4.6 | 2.0 | 1.2 | 1 GiB | 2013 - 2016 | ✔️
 GCN 3.0 | 12.0 (12_0) | 6.3 | 4.6 | 2.0 | 1.2 | 1 GiB | 2014 - 2019 | ✔️
 GCN 4.0 | 12.0 (12_0) | 6.4 | 4.6 | 2.0 | 1.2 | 2 GiB | 2016 - 2020 | ✔️
+GCN 5.0 | 12.0 (12_1) | 6.4 | 4.6 | 2.0 | 1.2 | 4 GiB | 2017 - 2020 | ✔️
 
 * TeraScale (a): **ATI**: R600, RV610, RV630, M72, M74, M76
 * TeraScale (b): **ATI**: R680, RV620, RV635, RV670, M82, M86, M88; **AMD**: RV670
@@ -24,14 +25,7 @@ GCN 4.0 | 12.0 (12_0) | 6.4 | 4.6 | 2.0 | 1.2 | 2 GiB | 2016 - 2020 | ✔️
 * GCN 2.0: Beema, Bonaire, Emerald, Grenada, Hawaii, Kalindi, Saturn, Spectre, Spectre Lite, Spectre SL, Strato, Tobago, Vesuvius
 * GCN 3.0: Amethyst, Antigua, Capsaicin, Fiji, Meso, Polaris 24, Stoney, Tonga, Topaz, Wani, Weston
 * GCN 4.0: Baffin, Ellesmere, Lexa, Polaris 20, Polaris 21, Polaris 22, Polaris 23, Polaris 30, Polaris 31
-
-### AMD Radeon RX Vega series
-* D3D: 12.0; 12_1
-* D3D SM: 6.4
-* OpenGL: 4.6
-* OpenCL: 2.0
-* Vulkan: 1.1
-* Memory: 8GB - 16GB
+* GCN 5.0: Fenghuang, Picasso, Raven, Vega 10, Vega 12
 
 ### AMD Radeon RX 5000 series
 * D3D: 12.0; 12_1
