@@ -84,4 +84,8 @@
 ## Windows 10 1709 RS3 Fall Creators Update (Build 16299)
 * Desktop ARM64 support (UWP + Win32)
 
+## Windows 10 2004 20H1 May 2020 Update (Build 19041)
+* DirectX 12 Ultimate
+* Segment Heap
+
 [Ref1]: https://www.youtube.com/watch?v=E3wTajGZOsA
