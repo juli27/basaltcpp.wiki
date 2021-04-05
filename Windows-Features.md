@@ -77,6 +77,7 @@
 ## Windows 10 1607 RS1 Anniversary Update (Build 14393)
 * DXGI 1.5
 * Direct2D 1.4
+* Removal of the MAX_PATH limit (opt-in) [[2]][Ref2]
 
 ## Windows 10 1703 RS2 Creators Update (Build 15063)
 * Per monitor (v2) dpi aware
@@ -92,3 +93,4 @@
 * Segment Heap
 
 [Ref1]: https://www.youtube.com/watch?v=E3wTajGZOsA
+[Ref2]: https://docs.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation#enable-long-paths-in-windows-10-version-1607-and-later
