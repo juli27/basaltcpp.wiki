@@ -19,6 +19,19 @@
 * [x] GetAdapterCount
 * [x] GetAdapterDisplayMode
 * [ ] GetAdapterIdentifier
+  * [x] Adapter
+  * [x] ~~Flags~~
+  * [ ] pIdentifier
+    * [x] Driver
+    * [x] Description
+    * [ ] DeviceName
+    * [x] DriverVersion
+    * [ ] VendorId
+    * [ ] DeviceId
+    * [ ] SubSysId
+    * [ ] Revision
+    * [ ] DeviceIdentifier
+    * [x] ~~WHQLLevel~~
 * [x] GetAdapterModeCount
 * [ ] GetAdapterMonitor
 * [ ] GetDeviceCaps
