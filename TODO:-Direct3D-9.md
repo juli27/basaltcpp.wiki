@@ -15,6 +15,39 @@
 * [ ] CheckDeviceMultiSampleType
 * [ ] CheckDeviceType
 * [ ] CreateDevice
+  * [x] Adapter
+  * [x] DeviceType
+    * [x] ~~D3DDEVTYPE_NULLREF~~
+    * [x] ~~D3DDEVTYPE_REF~~
+    * [x] ~~D3DDEVTYPE_SW~~
+  * [x] hFocusWindow
+  * [ ] BehaviorFlags
+    * [ ] D3DCREATE_FPU_PRESERVE
+    * [ ] D3DCREATE_MULTITHREADED
+    * [ ] D3DCREATE_PUREDEVICE
+    * [x] ~~D3DCREATE_SOFTWARE_VERTEXPROCESSING~~
+    * [x] D3DCREATE_HARDWARE_VERTEXPROCESSING
+    * [x] ~~D3DCREATE_MIXED_VERTEXPROCESSING~~
+    * [x] D3DCREATE_DISABLE_DRIVER_MANAGEMENT
+    * [ ] D3DCREATE_ADAPTERGROUP_DEVICE
+    * [ ] D3DCREATE_DISABLE_DRIVER_MANAGEMENT_EX
+    * [ ] D3DCREATE_NOWINDOWCHANGES
+  * [ ] pPresentationParameters
+    * [ ] BackBufferWidth
+    * [ ] BackBufferHeight
+    * [ ] BackBufferFormat
+    * [ ] BackBufferCount
+    * [ ] MultiSampleType
+    * [ ] MultiSampleQuality
+    * [ ] SwapEffect
+    * [x] hDeviceWindow
+    * [x] Windowed
+    * [ ] EnableAutoDepthStencil
+    * [ ] AutoDepthStencilFormat
+    * [ ] Flags
+    * [ ] FullScreen_RefreshRateInHz
+    * [ ] PresentationInterval
+  * [x] ppReturnedDeviceInterface
 * [x] EnumAdapterModes
 * [x] GetAdapterCount
 * [x] GetAdapterDisplayMode
