@@ -34,6 +34,8 @@ RDNA 1.0 | 12.0 (12_1) | 6.5 | 4.6 | 2.0 | 1.2 | 3 GiB | 2019 - 2020 | ✔️
 ## Nvidia
 Architecture | Direct3D | Direct3D Shader Model | OpenGL | OpenCL | Vulkan | Min. Memory | Used | Supported by Nvidia
 -------------|----------|-----------------------|--------|--------|--------|-------------|------|--------------------
+Rankine | 9.0a | 2.0a | 2.1 | n/a | n/a | 64 MiB | 2003 - 2005 | ❌
+Curie | 9.0c / 11.0 (9_3) | 3.0 | 2.1 | n/a | n/a | 128 MiB | 2004 - 2007 | ❌
 Fermi | 12.0 (11_0) | 5.1 | 4.6 | 1.1 | n/a | 512 MiB | 2010 - 2015 | ❌
 Kepler | 12.0 (11_0) | 5.1 | 4.6 | 1.2 | 1.1 | 1 GiB | 2012 - 2015 | desktop: ✔️ mobile: ❌
 Kepler (GK110B) | 12.0 (11_1) | 5.1 | 4.6 | 1.2 | 1.1 | 3 GiB | 2013 - 2014 | ✔️
