@@ -1,7 +1,7 @@
 ## ATI/AMD
 Architecture | Direct3D | Direct3D Shader Model | OpenGL | OpenCL | Vulkan | Min. Memory | Used | Supported by AMD
 -------------|----------|-----------------------|--------|--------|--------|-------------|------|-----------------
-R300 Series | 9.0 | 2.0 | 2.0 | n/a | n/a | 64 MiB | 2002 - 2003 | ❌
+R300 Series | 9.0 | 2.0 | 2.0 (partial) | n/a | n/a | 64 MiB | 2002 - 2003 | ❌
 R500 Fudo | 9.0c (9_3) | 3.0 | 2.0 | n/a | n/a | 64 MiB | 2005 - 2007 | ❌
 TeraScale (a) | 10.0 (10_0) | 4.0 | 3.3 | n/a | n/a | 256 MiB | 2007 - 2009 | ❌
 TeraScale (b) | 10.1 (10_1) | 4.1 | 3.3 | n/a | n/a | 256 MiB | 2007 - 2011 | ❌
