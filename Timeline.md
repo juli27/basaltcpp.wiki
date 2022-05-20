@@ -4,13 +4,17 @@
 * (1998-10-14) OpenGL 1.2.1
 * (2000-11-??) Direct3D 8.0
 * (2001-08-14) OpenGL 1.3
+* (2002-07-18) ATI Radeon R300 series
 * (2002-07-24) OpenGL 1.4
 * (2002-12-16) Direct3D 9.0
+* (2003-03-26) Direct3D 9.0a
 * (2003-07-29) OpenGL 1.5
+* (2004-04-14) Nvidia GeForce 6 Series
+* (2004-05-01) ATI Radeon R400 series
 * (2004-08-06) Direct3D 9.0c
 * (2004-09-07) OpenGL 2.0
 * (2005-10-05) ATI Radeon X1000 series
-* (2006-07-02) OpenGL 2.1
+* (2006-08-02) OpenGL 2.1
 * (2007-01-30) Windows Vista
 * (2007-02-08) EGL 1.3
 * (2007-03-??) OpenGL ES 2.0
