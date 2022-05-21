@@ -8,11 +8,16 @@
 * (2002-07-24) OpenGL 1.4
 * (2002-12-16) Direct3D 9.0
 * (2003-03-26) Direct3D 9.0a
+* (2003-07-23) EGL 1.0
+* (2003-07-28) OpenGL ES 1.0
 * (2003-07-29) OpenGL 1.5
 * (2004-04-14) Nvidia GeForce 6 Series
 * (2004-05-01) ATI Radeon R400 series
+* (2004-08-05) EGL 1.1
+* (2004-08-09) OpenGL ES 1.1
 * (2004-08-06) Direct3D 9.0c
 * (2004-09-07) OpenGL 2.0
+* (2005-07-08) EGL 1.2
 * (2005-10-05) ATI Radeon X1000 series
 * (2006-08-02) OpenGL 2.1
 * (2007-01-30) Windows Vista
@@ -24,11 +29,16 @@
 * (2008-05-29) EGL 1.4
 * (2008-06-25) ATI Radeon HD 4000 series
 * (2008-08-11) OpenGL 3.0
+* (2008-09-23) Android 1.0
+* (2009-02-09) Android 1.1
 * (2009-03-24) OpenGL 3.1
+* (2009-04-27) Android 1.5
 * (2009-05-26) Windows Vista SP2
 * (2009-08-03) OpenGL 3.2
+* (2009-09-15) Android 1.6
 * (2009-09-23) ATI Radeon HD 5000 series
 * (2009-10-22) Windows 7
+* (2009-10-27) Android 2.0
 * (2009-10-27) Windows Vista SP2 Platform Update
 * (2010-03-11) OpenGL 3.3
 * (2010-03-11) OpenGL 4.0
