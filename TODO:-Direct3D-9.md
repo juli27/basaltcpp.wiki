@@ -14,6 +14,15 @@
 * [ ] CheckDeviceFormatConversion
 * [ ] CheckDeviceMultiSampleType
 * [ ] CheckDeviceType
+  * [ ] Adapter
+  * [ ] DeviceType
+    * [ ] D3DDEVTYPE_HAL
+    * [x] ~~D3DDEVTYPE_NULLREF~~
+    * [x] ~~D3DDEVTYPE_REF~~
+    * [x] ~~D3DDEVTYPE_SW~~
+  * [ ] DisplayFormat
+  * [ ] BackBufferFormat
+  * [ ] Windowed
 * [ ] CreateDevice
   * [x] Adapter
   * [x] DeviceType
