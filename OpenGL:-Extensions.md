@@ -4,7 +4,16 @@
   * obsoletes `GL_EXT_subtexture`, `GL_EXT_copy_texture`
   * obsoletes `GL_EXT_texture_object`, `GL_EXT_vertex_array`
   * obsoletes `GL_EXT_blend_logic_op` loosely?
-* [x] ~~1996-03-08: `GL_SGIX_reference_plane` (no impl)
+* [x] ~~1996-08-27: `GL_SGIX_texture_add_env`~~ (no impl)
+* [x] ~~1997-06-12: `GL_HP_convolution_border_modes`~~ (no impl)
+* [x] ~~1996-04-22: `GL_HP_image_transform`~~ (no impl)
+* [x] ~~1999-06-19: `GL_SGIX_fog_offset`~~ (no impl)
+* [x] ~~1999-03-30: `GL_SGIS_fog_function`~~ (no impl)
+* [ ] 1997-02-26: `GL_SGIX_depth_texture`
+  * requires `GL_EXT_texture`
+  * affected by `GL_EXT_texture3D`, `GL_EXT_subtexture`, `GL_EXT_copy_texture`
+* [x] ~~1996-05-09: `GL_SGIX_flush_raster`~~ (no impl)
+* [x] ~~1996-03-08: `GL_SGIX_reference_plane`~~ (no impl)
 * [x] ~~1995-10-31: `GL_SGIX_tag_sample_buffer`~~ (no impl)
 * [x] ~~1996-03-08: `GL_SGIX_framezoom`~~ (no impl)
 * [x] ~~1997-02-26: `GL_SGIX_texture_scale_bias`~~ (no impl)
