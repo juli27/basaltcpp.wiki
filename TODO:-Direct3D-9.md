@@ -10,19 +10,35 @@
 
 # IDirect3D9
 * [ ] CheckDepthStencilMatch
-* [ ] CheckDeviceFormat
-* [ ] CheckDeviceFormatConversion
-* [ ] CheckDeviceMultiSampleType
-* [ ] CheckDeviceType
   * [ ] Adapter
   * [ ] DeviceType
-    * [ ] D3DDEVTYPE_HAL
+  * [ ] AdapterFormat
+  * [ ] RenderTargetFormat
+  * [ ] DepthStencilFormat
+* [ ] CheckDeviceFormat
+  * [ ] Adapter
+  * [ ] DeviceType
+  * [ ] AdapterFormat
+  * [ ] Usage
+  * [ ] RType
+  * [ ] CheckFormat
+* [ ] CheckDeviceFormatConversion
+  * [ ] Adapter
+  * [ ] DeviceType
+  * [ ] SourceFormat
+  * [ ] TargetFormat
+* [ ] CheckDeviceMultiSampleType
+  * [ ] Adapter
+  * [ ] DeviceType
+  * [ ] SurfaceFormat
+  * [ ] Windowed
+  * [ ] MultiSampleType
+  * [ ] qQualityLevels
+* [x] CheckDeviceType
+  * [x] DeviceType
     * [x] ~~D3DDEVTYPE_NULLREF~~
     * [x] ~~D3DDEVTYPE_REF~~
     * [x] ~~D3DDEVTYPE_SW~~
-  * [ ] DisplayFormat
-  * [ ] BackBufferFormat
-  * [ ] Windowed
 * [ ] CreateDevice
   * [x] Adapter
   * [x] DeviceType
