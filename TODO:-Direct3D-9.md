@@ -16,9 +16,12 @@
   * [ ] RenderTargetFormat
   * [ ] DepthStencilFormat
 * [ ] CheckDeviceFormat
-  * [ ] Adapter
-  * [ ] DeviceType
-  * [ ] AdapterFormat
+  * [x] Adapter
+  * [x] DeviceType
+    * [x] ~~D3DDEVTYPE_NULLREF~~
+    * [x] ~~D3DDEVTYPE_REF~~
+    * [x] ~~D3DDEVTYPE_SW~~
+  * [x] AdapterFormat
   * [ ] Usage
   * [ ] RType
   * [ ] CheckFormat
