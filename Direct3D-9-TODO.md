@@ -174,11 +174,91 @@
   * [ ] SourceFormat
   * [ ] TargetFormat
 * [ ] CheckDeviceMultiSampleType
-  * [ ] Adapter
-  * [ ] DeviceType
+  * [x] Adapter
+  * [x] DeviceType
+    * [x] ~~D3DDEVTYPE_NULLREF~~
+    * [x] ~~D3DDEVTYPE_REF~~
+    * [x] ~~D3DDEVTYPE_SW~~
   * [ ] SurfaceFormat
-  * [ ] Windowed
+    * [x] ~~D3DFMT_UNKNOWN~~
+    * [x] ~~D3DFMT_R8G8B8~~
+    * [x] D3DFMT_A8R8G8B8
+    * [x] D3DFMT_X8R8G8B8
+    * [x] D3DFMT_R5G6B5
+    * [x] D3DFMT_X1R5G5B5
+    * [x] D3DFMT_A1R5G5B5
+    * [ ] D3DFMT_A4R4G4B4
+    * [x] ~~D3DFMT_R3G3B2~~
+    * [ ] D3DFMT_A8
+    * [x] ~~D3DFMT_A8R3G3B2~~
+    * [x] ~~D3DFMT_X4R4G4B4~~
+    * [ ] D3DFMT_A2B10G10R10
+    * [x] ~~D3DFMT_A8B8G8R8~~
+    * [ ] D3DFMT_X8B8G8R8
+    * [ ] D3DFMT_G16R16
+    * [x] D3DFMT_A2R10G10B10
+    * [ ] D3DFMT_A16B16G16R16
+    * [x] ~~D3DFMT_A8P8~~
+    * [x] ~~D3DFMT_P8~~
+    * [ ] D3DFMT_L8
+    * [x] ~~D3DFMT_A8L8~~
+    * [x] ~~D3DFMT_A4L4~~
+    * [x] ~~D3DFMT_V8U8~~
+    * [x] ~~D3DFMT_L6V5U5~~
+    * [x] ~~D3DFMT_X8L8V8U8~~
+    * [ ] D3DFMT_Q8W8V8U8
+    * [x] ~~D3DFMT_V16U16~~
+    * [x] ~~D3DFMT_A2W10V10U10~~
+    * [x] ~~D3DFMT_UYVY~~
+    * [x] ~~D3DFMT_R8G8_B8G8~~
+    * [x] ~~D3DFMT_YUY2~~
+    * [x] ~~D3DFMT_G8R8_G8B8~~
+    * [x] ~~D3DFMT_DXT1~~
+    * [x] ~~D3DFMT_DXT2~~
+    * [x] ~~D3DFMT_DXT3~~
+    * [x] ~~D3DFMT_DXT4~~
+    * [x] ~~D3DFMT_DXT5~~
+    * [ ] D3DFMT_D16_LOCKABLE
+    * [x] ~~D3DFMT_D32~~
+    * [x] ~~D3DFMT_D15S1~~
+    * [x] D3DFMT_D24S8
+    * [x] D3DFMT_D24X8
+    * [x] ~~D3DFMT_D24X4S4~~
+    * [x] D3DFMT_D16
+    * [ ] D3DFMT_D32F_LOCKABLE
+    * [x] ~~D3DFMT_D24FS8~~
+    * [ ] D3DFMT_L16
+    * [x] ~~D3DFMT_VERTEXDATA~~
+    * [x] ~~D3DFMT_INDEX16~~
+    * [x] ~~D3DFMT_INDEX32~~
+    * [ ] D3DFMT_Q16W16V16U16
+    * [x] ~~D3DFMT_MULTI2_ARGB8~~
+    * [ ] D3DFMT_R16F
+    * [ ] D3DFMT_G16R16F
+    * [ ] D3DFMT_A16B16G16R16F
+    * [ ] D3DFMT_R32F
+    * [ ] D3DFMT_G32R32F
+    * [ ] D3DFMT_A32B32G32R32F
+    * [x] ~~D3DFMT_CxV8U8~~
+  * [x] Windowed
   * [ ] MultiSampleType
+    * [x] D3DMULTISAMPLE_NONE
+    * [ ] D3DMULTISAMPLE_NONMASKABLE
+    * [x] D3DMULTISAMPLE_2_SAMPLES
+    * [ ] D3DMULTISAMPLE_3_SAMPLES
+    * [x] D3DMULTISAMPLE_4_SAMPLES
+    * [ ] D3DMULTISAMPLE_5_SAMPLES
+    * [ ] D3DMULTISAMPLE_6_SAMPLES
+    * [ ] D3DMULTISAMPLE_7_SAMPLES
+    * [x] D3DMULTISAMPLE_8_SAMPLES
+    * [ ] D3DMULTISAMPLE_9_SAMPLES
+    * [ ] D3DMULTISAMPLE_10_SAMPLES
+    * [ ] D3DMULTISAMPLE_11_SAMPLES
+    * [ ] D3DMULTISAMPLE_12_SAMPLES
+    * [ ] D3DMULTISAMPLE_13_SAMPLES
+    * [ ] D3DMULTISAMPLE_14_SAMPLES
+    * [ ] D3DMULTISAMPLE_15_SAMPLES
+    * [ ] D3DMULTISAMPLE_16_SAMPLES
   * [ ] qQualityLevels
 * [x] CheckDeviceType
   * [x] DeviceType
