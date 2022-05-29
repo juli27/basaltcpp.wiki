@@ -329,6 +329,22 @@
   * [ ] DevCaps
   * [ ] PrimitiveMiscCaps
   * [ ] RasterCaps
+    * [x] `D3DPRASTERCAPS_DITHER`
+    * [x] `D3DPRASTERCAPS_ZTEST`
+    * [ ] `D3DPRASTERCAPS_FOGVERTEX`
+    * [ ] `D3DPRASTERCAPS_FOGTABLE`
+    * [ ] `D3DPRASTERCAPS_MIPMAPLODBIAS`
+    * [x] ~~`D3DPRASTERCAPS_ZBUFFERLESSHSR`~~
+    * [ ] `D3DPRASTERCAPS_FOGRANGE`
+    * [ ] `D3DPRASTERCAPS_ANISOTROPY`
+    * [x] ~~`D3DPRASTERCAPS_WBUFFER`~~
+    * [ ] `D3DPRASTERCAPS_WFOG`
+    * [ ] `D3DPRASTERCAPS_ZFOG`
+    * [ ] `D3DPRASTERCAPS_COLORPERSPECTIVE`
+    * [ ] `D3DPRASTERCAPS_SCISSORTEST`
+    * [ ] `D3DPRASTERCAPS_SLOPESCALEDEPTHBIAS`
+    * [ ] `D3DPRASTERCAPS_DEPTHBIAS`
+    * [ ] `D3DPRASTERCAPS_MULTISAMPLE_TOGGLE`
   * [ ] ZCmpCaps
   * [ ] SrcBlendCaps
   * [ ] DestBlendCaps
@@ -432,29 +448,24 @@
 * [x] ~~RegisterSoftwareDevice~~
 
 # IDirect3DDevice9
-- [x] BeginScene
-- [x] EndScene
-- [ ] GetDeviceCaps
-  - *See IDirect3D::GetDeviceCaps*
-
-## TODO
-* BeginStateBlock
-* Clear
+* [x] BeginScene
+* [ ] BeginStateBlock
+* [ ] Clear
   * `Count` && `pRects`
   * `Z` validation
   * `Stencil` validation
-* ColorFill
-* CreateAdditionalSwapChain
-* CreateCubeTexture
-* CreateDepthStencilSurface
-* CreateIndexBuffer
-* CreateOffscreenPlainSurface
-* CreatePixelShader
-* CreateQuery
-* CreateRenderTarget
-* CreateStateBlock
-* CreateTexture
-* CreateVertexBuffer
+* [ ] ColorFill
+* [ ] CreateAdditionalSwapChain
+* [ ] CreateCubeTexture
+* [ ] CreateDepthStencilSurface
+* [ ] CreateIndexBuffer
+* [ ] CreateOffscreenPlainSurface
+* [ ] CreatePixelShader
+* [ ] CreateQuery
+* [ ] CreateRenderTarget
+* [ ] CreateStateBlock
+* [ ] CreateTexture
+* [ ] CreateVertexBuffer
   * `D3DUSAGE_DONOTCLIP`
   * `D3DUSAGE_DYNAMIC`
   * `D3DUSAGE_POINTS`
@@ -466,124 +477,230 @@
   * FVF validation
   * non FVF vertex buffers (programmable pipeline)
   * `D3DPOOL`
-* CreateVertexDeclaration
-* CreateVertexShader
-* CreateVolumeTexture
-* DeletePatch
-* DrawIndexedPrimitive
-* DrawPrimitive
+* [ ] CreateVertexDeclaration
+* [ ] CreateVertexShader
+* [ ] CreateVolumeTexture
+* [ ] DeletePatch
+* [ ] DrawIndexedPrimitive
+* [x] ~~DrawIndexedPrimitiveUP~~
+* [ ] DrawPrimitive
   * `StartVertex` && `PrimitiveCount` validation
-* DrawRectPatch
-* DrawTriPatch
-* EndStateBlock
-* EvictManagedResources
-* GetAvailableTextureMem
-* GetClipPlane
-* GetClipStatus
-* GetCurrentTexturePalette
-* GetNPatchMode
-* GetNumberOfSwapChains
-* GetRenderTargetData
-* GetSwapChain
-* LightEnable
+* [x] ~~DrawPrimitiveUP~~
+* [ ] DrawRectPatch
+* [ ] DrawTriPatch
+* [x] EndScene
+* [ ] EndStateBlock
+* [ ] EvictManagedResources
+* [ ] GetAvailableTextureMem
+* [x] ~~GetBackBuffer~~
+* [ ] GetClipPlane
+* [ ] GetClipStatus
+* [x] ~~GetCreationParameters~~
+* [ ] GetCurrentTexturePalette
+* [x] ~~GetDepthStencilSurface~~
+* [ ] GetDeviceCaps
+  * *See IDirect3D::GetDeviceCaps*
+* [x] ~~GetDirect3D~~
+* [x] ~~GetDisplayMode~~
+* [x] ~~GetFrontBufferData~~
+* [x] ~~GetFVF~~
+* [x] ~~GetGammaRamp~~
+* [x] ~~GetIndices~~
+* [x] ~~GetLight~~
+* [x] ~~GetLightEnable~~
+* [x] ~~GetMaterial~~
+* [ ] GetNPatchMode
+* [ ] GetNumberOfSwapChains
+* [x] ~~GetPaletteEntries~~
+* [x] ~~GetPixelShader~~
+* [x] ~~GetPixelShaderConstantB~~
+* [x] ~~GetPixelShaderConstantF~~
+* [x] ~~GetPixelShaderConstantI~~
+* [x] ~~GetRasterStatus~~
+* [x] ~~GetRenderState~~
+* [x] ~~GetRenderTarget~~
+* [ ] GetRenderTargetData
+* [x] ~~GetSamplerState~~
+* [x] ~~GetScissorRect~~
+* [x] ~~GetSoftwareVertexProcessing~~
+* [x] ~~GetStreamSource~~
+* [x] ~~GetStreamSourceFreq~~
+* [ ] GetSwapChain
+* [x] ~~GetTexture~~
+* [x] ~~GetTextureStageState~~
+* [x] ~~GetTransform~~
+* [x] ~~GetVertexDeclaration~~
+* [x] ~~GetVertexShader~~
+* [x] ~~GetVertexShaderConstantB~~
+* [x] ~~GetVertexShaderConstantF~~
+* [x] ~~GetVertexShaderConstantI~~
+* [x] ~~GetViewport~~
+* [ ] LightEnable
   * disable unused enabled lights in SetLights
-* MultiplyTransform
-* ProcessVertices
-* Reset
-* SetClipPlane
-* SetClipStatus
-* SetCurrentTexturePalette
-* SetCursorPosition
-* SetCursorProperties
-* SetDepthStencilSurface
-* SetIndices
-* SetLight
+* [ ] MultiplyTransform
+* [x] ~~Present~~
+* [ ] ProcessVertices
+* [ ] Reset
+* [ ] SetClipPlane
+* [ ] SetClipStatus
+* [ ] SetCurrentTexturePalette
+* [ ] SetCursorPosition
+* [ ] SetCursorProperties
+* [ ] SetDepthStencilSurface
+* [x] ~~SetDialogBoxMode~~
+* [ ] SetFVF
+  * [ ] FVF
+    * [x] `D3DFVF_XYZ`
+    * [x] `D3DFVF_XYZRHW`
+    * [ ] `D3DFVF_XYZB1`
+    * [ ] `D3DFVF_XYZB2`
+    * [ ] `D3DFVF_XYZB3`
+    * [ ] `D3DFVF_XYZB4`
+    * [ ] `D3DFVF_XYZB5`
+    * [ ] `D3DFVF_XYZW`
+    * [x] `D3DFVF_NORMAL`
+    * [x] `D3DFVF_PSIZE`
+    * [x] `D3DFVF_DIFFUSE`
+    * [x] `D3DFVF_SPECULAR`
+    * [x] `D3DFVF_TEX0`
+    * [x] `D3DFVF_TEX1`
+    * [x] `D3DFVF_TEX2`
+    * [x] `D3DFVF_TEX3`
+    * [x] `D3DFVF_TEX4`
+    * [x] `D3DFVF_TEX5`
+    * [x] `D3DFVF_TEX6`
+    * [x] `D3DFVF_TEX7`
+    * [x] `D3DFVF_TEX8`
+    * [x] `D3DFVF_TEXCOORDSIZE1`
+    * [x] `D3DFVF_TEXCOORDSIZE2`
+    * [x] `D3DFVF_TEXCOORDSIZE3`
+    * [x] `D3DFVF_TEXCOORDSIZE4`
+    * [ ] `D3DFVF_LASTBETA_UBYTE4`
+    * [ ] `D3DFVF_LASTBETA_D3DCOLOR`
+* [ ] SetGammaRamp
+* [ ] SetIndices
+* [ ] SetLight
   * `Specular`
-* SetMaterial
+* [ ] SetMaterial
   * `Specular` && `Power`
-* SetNPatchMode
-* SetPaletteEntries
-* SetPixelShader
-* SetPixelShaderConstantB
-* SetPixelShaderConstantF
-* SetPixelShaderConstantI
-* SetRenderState
-  * `State` && `Value`
-    * `D3DRS_ALPHATESTENABLE`
-    * `D3DRS_LASTPIXEL`
-    * `D3DRS_SRCBLEND`
-    * `D3DRS_DESTBLEND`
-    * `D3DRS_ALPHAREF`
-    * `D3DRS_ALPHAFUNC`
-    * `D3DRS_DITHERENABLE`
-    * `D3DRS_ALPHABLENDENABLE`
-    * `D3DRS_FOGENABLE`
-    * `D3DRS_SPECULARENABLE`
-    * `D3DRS_FOGCOLOR`
-    * `D3DRS_FOGTABLEMODE`
-    * `D3DRS_FOGSTART`
-    * `D3DRS_FOGEND`
-    * `D3DRS_FOGDENSITY`
-    * `D3DRS_RANGEFOGENABLE`
-    * `D3DRS_STENCILENABLE`
-    * `D3DRS_STENCILFAIL`
-    * `D3DRS_STENCILZFAIL`
-    * `D3DRS_STENCILPASS`
-    * `D3DRS_STENCILFUNC`
-    * `D3DRS_STENCILREF`
-    * `D3DRS_STENCILMASK`
-    * `D3DRS_STENCILWRITEMASK`
-    * `D3DRS_TEXTUREFACTOR`
-    * `D3DRS_WRAP<n>`
-    * `D3DRS_CLIPPING`
-    * `D3DRS_FOGVERTEXMODE`
-    * `D3DRS_COLORVERTEX`
-    * `D3DRS_LOCALVIEWER`
-    * `D3DRS_NORMALIZENORMALS`
-    * `D3DRS_DIFFUSEMATERIALSOURCE`
-    * `D3DRS_SPECULARMATERIALSOURCE`
-    * `D3DRS_AMBIENTMATERIALSOURCE`
-    * `D3DRS_EMISSIVEMATERIALSOURCE`
-    * `D3DRS_VERTEXBLEND`
-    * `D3DRS_CLIPPLANEENABLE`
-    * `D3DRS_POINTSIZE`
-    * `D3DRS_POINTSIZE_MIN`
-    * `D3DRS_POINTSPRITEENABLE`
-    * `D3DRS_POINTSCALEENABLE`
-    * `D3DRS_POINTSCALE_<x>`
-    * `D3DRS_MULTISAMPLEANTIALIAS`
-    * `D3DRS_MULTISAMPLEMASK`
-    * `D3DRS_PATCHEDGESTYLE`
-    * `D3DRS_DEBUGMONITORTOKEN`
-    * `D3DRS_POINTSIZE_MAX`
-    * `D3DRS_INDEXEDVERTEXBLENDENABLE`
-    * `D3DRS_COLORWRITEENABLE`
-    * `D3DRS_TWEENFACTOR`
-    * `D3DRS_BLENDOP`
-    * `D3DRS_POSITIONDEGREE`
-    * `D3DRS_NORMALDEGREE`
-    * `D3DRS_SCISSORTESTENABLE`
-    * `D3DRS_SLOPESCALEDEPTHBIAS`
-    * `D3DRS_ANTIALIASEDLINEENABLE`
-    * `D3DRS_MINTESSELLATIONLEVEL`
-    * `D3DRS_MAXTESSELLATIONLEVEL`
-    * `D3DRS_ADAPTIVETESS_<x>`
-    * `D3DRS_ENABLEADAPTIVETESSELLATION`
-    * `D3DRS_TWOSIDEDSTENCILMODE`
-    * `D3DRS_CCW_STENCILFAIL`
-    * `D3DRS_CCW_STENCILZFAIL`
-    * `D3DRS_CCW_STENCILPASS`
-    * `D3DRS_CCW_STENCILFUNC`
-    * `D3DRS_COLORWRITEENABLE<n>`
-    * `D3DRS_BLENDFACTOR`
-    * `D3DRS_SRGBWRITEENABLE`
-    * `D3DRS_DEPTHBIAS`
-    * `D3DRS_SEPARATEALPHABLENDENABLE`
-    * `D3DRS_SRCBLENDALPHA`
-    * `D3DRS_DESTBLENDALPHA`
-    * `D3DRS_BLENDOPALPHA`
-* SetRenderTarget
-* SetSamplerState
+* [ ] SetNPatchMode
+* [ ] SetPaletteEntries
+* [ ] SetPixelShader
+* [ ] SetPixelShaderConstantB
+* [ ] SetPixelShaderConstantF
+* [ ] SetPixelShaderConstantI
+* [ ] SetRenderState
+  * [ ] State
+    * [x] `D3DRS_ZENABLE`
+    * [x] `D3DRS_FILLMODE`
+    * [x] `D3DRS_SHADEMODE`
+    * [ ] `D3DRS_ZWRITEENABLE`
+    * [ ] `D3DRS_ALPHATESTENABLE`
+    * [ ] `D3DRS_LASTPIXEL`
+    * [ ] `D3DRS_SRCBLEND`
+    * [ ] `D3DRS_DESTBLEND`
+    * [x] `D3DRS_CULLMODE`
+    * [x] `D3DRS_ZFUNC`
+    * [ ] `D3DRS_ALPHAREF`
+    * [ ] `D3DRS_ALPHAFUNC`
+    * [x] `D3DRS_DITHERENABLE`
+    * [ ] `D3DRS_ALPHABLENDENABLE`
+    * [ ] `D3DRS_FOGENABLE`
+    * [ ] `D3DRS_SPECULARENABLE`
+    * [ ] `D3DRS_FOGCOLOR`
+    * [ ] `D3DRS_FOGTABLEMODE`
+    * [ ] `D3DRS_FOGSTART`
+    * [ ] `D3DRS_FOGEND`
+    * [ ] `D3DRS_FOGDENSITY`
+    * [ ] `D3DRS_RANGEFOGENABLE`
+    * [ ] `D3DRS_STENCILENABLE`
+    * [ ] `D3DRS_STENCILFAIL`
+    * [ ] `D3DRS_STENCILZFAIL`
+    * [ ] `D3DRS_STENCILPASS`
+    * [ ] `D3DRS_STENCILFUNC`
+    * [ ] `D3DRS_STENCILREF`
+    * [ ] `D3DRS_STENCILMASK`
+    * [ ] `D3DRS_STENCILWRITEMASK`
+    * [ ] `D3DRS_TEXTUREFACTOR`
+    * [ ] `D3DRS_WRAP0`
+    * [ ] `D3DRS_WRAP1`
+    * [ ] `D3DRS_WRAP2`
+    * [ ] `D3DRS_WRAP3`
+    * [ ] `D3DRS_WRAP4`
+    * [ ] `D3DRS_WRAP5`
+    * [ ] `D3DRS_WRAP6`
+    * [ ] `D3DRS_WRAP7`
+    * [ ] `D3DRS_CLIPPING`
+    * [x] `D3DRS_LIGHTING`
+    * [ ] `D3DRS_AMBIENT`
+    * [ ] `D3DRS_FOGVERTEXMODE`
+    * [ ] `D3DRS_COLORVERTEX`
+    * [ ] `D3DRS_LOCALVIEWER`
+    * [ ] `D3DRS_NORMALIZENORMALS`
+    * [ ] `D3DRS_DIFFUSEMATERIALSOURCE`
+    * [ ] `D3DRS_SPECULARMATERIALSOURCE`
+    * [ ] `D3DRS_AMBIENTMATERIALSOURCE`
+    * [ ] `D3DRS_EMISSIVEMATERIALSOURCE`
+    * [ ] `D3DRS_VERTEXBLEND`
+    * [ ] `D3DRS_CLIPPLANEENABLE`
+    * [ ] `D3DRS_POINTSIZE`
+    * [ ] `D3DRS_POINTSIZE_MIN`
+    * [ ] `D3DRS_POINTSPRITEENABLE`
+    * [ ] `D3DRS_POINTSCALEENABLE`
+    * [ ] `D3DRS_POINTSCALE_A`
+    * [ ] `D3DRS_POINTSCALE_B`
+    * [ ] `D3DRS_POINTSCALE_C`
+    * [ ] `D3DRS_MULTISAMPLEANTIALIAS`
+    * [ ] `D3DRS_MULTISAMPLEMASK`
+    * [ ] `D3DRS_PATCHEDGESTYLE`
+    * [ ] `D3DRS_DEBUGMONITORTOKEN`
+    * [ ] `D3DRS_POINTSIZE_MAX`
+    * [ ] `D3DRS_INDEXEDVERTEXBLENDENABLE`
+    * [ ] `D3DRS_COLORWRITEENABLE`
+    * [ ] `D3DRS_TWEENFACTOR`
+    * [ ] `D3DRS_BLENDOP`
+    * [ ] `D3DRS_POSITIONDEGREE`
+    * [ ] `D3DRS_NORMALDEGREE`
+    * [ ] `D3DRS_SCISSORTESTENABLE`
+    * [ ] `D3DRS_SLOPESCALEDEPTHBIAS`
+    * [ ] `D3DRS_ANTIALIASEDLINEENABLE`
+    * [ ] `D3DRS_MINTESSELLATIONLEVEL`
+    * [ ] `D3DRS_MAXTESSELLATIONLEVEL`
+    * [ ] `D3DRS_ADAPTIVETESS_X`
+    * [ ] `D3DRS_ADAPTIVETESS_Y`
+    * [ ] `D3DRS_ADAPTIVETESS_Z`
+    * [ ] `D3DRS_ADAPTIVETESS_W`
+    * [ ] `D3DRS_ENABLEADAPTIVETESSELLATION`
+    * [ ] `D3DRS_TWOSIDEDSTENCILMODE`
+    * [ ] `D3DRS_CCW_STENCILFAIL`
+    * [ ] `D3DRS_CCW_STENCILZFAIL`
+    * [ ] `D3DRS_CCW_STENCILPASS`
+    * [ ] `D3DRS_CCW_STENCILFUNC`
+    * [ ] `D3DRS_COLORWRITEENABLE1`
+    * [ ] `D3DRS_COLORWRITEENABLE2`
+    * [ ] `D3DRS_COLORWRITEENABLE3`
+    * [ ] `D3DRS_BLENDFACTOR`
+    * [ ] `D3DRS_SRGBWRITEENABLE`
+    * [ ] `D3DRS_DEPTHBIAS`
+    * [ ] `D3DRS_WRAP8`
+    * [ ] `D3DRS_WRAP9`
+    * [ ] `D3DRS_WRAP10`
+    * [ ] `D3DRS_WRAP11`
+    * [ ] `D3DRS_WRAP12`
+    * [ ] `D3DRS_WRAP13`
+    * [ ] `D3DRS_WRAP14`
+    * [ ] `D3DRS_WRAP15`
+    * [ ] `D3DRS_SEPARATEALPHABLENDENABLE`
+    * [ ] `D3DRS_SRCBLENDALPHA`
+    * [ ] `D3DRS_DESTBLENDALPHA`
+    * [ ] `D3DRS_BLENDOPALPHA`
+  * [ ] Value
+    * `D3DRS_ZENABLE`
+      * [x] ~~`D3DZB_USEW`~~
+    * `D3DRS_SHADEMODE`
+      * [x] ~~`D3DSHADE_PHONG`~~
+* [ ] SetRenderTarget
+* [ ] SetSamplerState
   * `Sampler`
   * `D3DSAMP_BORDERCOLOR`
   * `D3DSAMP_MIPMAPLODBIAS`
@@ -591,14 +708,15 @@
   * `D3DSAMP_SRGBTEXTURE`
   * `D3DSAMP_ELEMENTINDEX`
   * `D3DSAMP_DMAPOFFSET`
-* SetScissorRect
-* SetStreamSource
+* [ ] SetScissorRect
+* [x] ~~SetSoftwareVertexProcessing~~
+* [ ] SetStreamSource
   * `StreamNumber` (programmable pipeline)
   * `Stride` non FVF (programmable pipeline)
-* SetStreamSourceFreq
-* SetTexture
+* [ ] SetStreamSourceFreq
+* [ ] SetTexture
   * `Stage`
-* SetTextureStageState
+* [ ] SetTextureStageState
   * `Stage`
   * `D3DTSS_COLOROP`
   * `D3DTSS_COLORARG1`
@@ -618,59 +736,19 @@
   * `D3DTSS_ALPHAARG0`
   * `D3DTSS_RESULTARG`
   * `D3DTSS_CONSTANT`
-* SetTransform
-* SetVertexDeclaration
-* SetVertexShader
-* SetVertexShaderConstantB
-* SetVertexShaderConstantF
-* SetVertexShaderConstantI
-* SetViewport
-* ShowCursor
-* StretchRect
-* TestCooperativeLevel
-* UpdateSurface
-* UpdateTexture
-* ValidateDevice
-
-## SKIP
-* DrawIndexedPrimitiveUP
-* DrawPrimitiveUP
-* GetBackBuffer
-* GetCreationParameters
-* GetDepthStencilSurface
-* GetDirect3D
-* GetDisplayMode
-* GetFrontBufferData
-* GetFVF
-* GetGammaRamp
-* GetIndices
-* GetLight
-* GetLightEnable
-* GetMaterial
-* GetPaletteEntries
-* GetPixelShader
-* GetPixelShaderConstantB
-* GetPixelShaderConstantF
-* GetPixelShaderConstantI
-* GetRasterStatus
-* GetRenderState
-* GetRenderTarget
-* GetSamplerState
-* GetScissorRect
-* GetSoftwareVertexProcessing
-* GetStreamSource
-* GetStreamSourceFreq
-* GetTexture
-* GetTransform
-* GetVertexDeclaration
-* GetVertexShader
-* GetVertexShaderConstantB
-* GetVertexShaderConstantF
-* GetVertexShaderConstantI
-* GetViewport
-* Present
-* SetDialogBoxMode
-* SetSoftwareVertexProcessing
+* [ ] SetTransform
+* [ ] SetVertexDeclaration
+* [ ] SetVertexShader
+* [ ] SetVertexShaderConstantB
+* [ ] SetVertexShaderConstantF
+* [ ] SetVertexShaderConstantI
+* [ ] SetViewport
+* [ ] ShowCursor
+* [ ] StretchRect
+* [ ] TestCooperativeLevel
+* [ ] UpdateSurface
+* [ ] UpdateTexture
+* [ ] ValidateDevice
 
 # Vertex Buffer
 ## Locking
