@@ -286,17 +286,17 @@
   * [ ] pPresentationParameters
     * [ ] BackBufferWidth
     * [ ] BackBufferHeight
-    * [ ] BackBufferFormat
+    * [x] BackBufferFormat
     * [ ] BackBufferCount
     * [ ] MultiSampleType
     * [ ] MultiSampleQuality
     * [ ] SwapEffect
     * [x] hDeviceWindow
     * [x] Windowed
-    * [ ] EnableAutoDepthStencil
+    * [x] EnableAutoDepthStencil
     * [ ] AutoDepthStencilFormat
     * [ ] Flags
-    * [ ] FullScreen_RefreshRateInHz
+    * [x] FullScreen_RefreshRateInHz
     * [ ] PresentationInterval
   * [x] ppReturnedDeviceInterface
 * [x] EnumAdapterModes
@@ -319,15 +319,69 @@
 * [x] GetAdapterModeCount
 * [ ] GetAdapterMonitor
 * [ ] GetDeviceCaps
-  * [ ] DeviceType
-  * [ ] AdapterOrdinal
+  * [x] ~~DeviceType~~
+  * [x] ~~AdapterOrdinal~~
   * [ ] Caps
+    * [ ] `D3DCAPS_READ_SCANLINE`
   * [ ] Caps2
+    * [ ] `D3DCAPS2_FULLSCREENGAMMA`
+    * [x] ~~`D3DCAPS2_CANCALIBRATEGAMMA`~~
+    * [x] ~~`D3DCAPS2_CANMANAGERESOURCE`~~
+    * [ ] `D3DCAPS2_DYNAMICTEXTURES`
+    * [ ] `D3DCAPS2_CANAUTOGENMIPMAP`
   * [ ] Caps3
+    * [ ] `D3DCAPS3_ALPHA_FULLSCREEN_FLIP_OR_DISCARD`
+    * [ ] `D3DCAPS3_LINEAR_TO_SRGB_PRESENTATION`
+    * [ ] `D3DCAPS3_COPY_TO_VIDMEM`
+    * [ ] `D3DCAPS3_COPY_TO_SYSTEMMEM`
   * [ ] PresentationIntervals
+    * [x] `D3DPRESENT_INTERVAL_ONE`
+    * [ ] `D3DPRESENT_INTERVAL_TWO`
+    * [ ] `D3DPRESENT_INTERVAL_THREE`
+    * [ ] `D3DPRESENT_INTERVAL_FOUR`
+    * [ ] `D3DPRESENT_INTERVAL_IMMEDIATE`
   * [ ] CursorCaps
+    * [ ] `D3DCURSORCAPS_COLOR`
+    * [x] ~~`D3DCURSORCAPS_LOWRES`~~
   * [ ] DevCaps
+    * [ ] `D3DDEVCAPS_EXECUTESYSTEMMEMORY`
+    * [ ] `D3DDEVCAPS_EXECUTEVIDEOMEMORY`
+    * [ ] `D3DDEVCAPS_TLVERTEXSYSTEMMEMORY`
+    * [ ] `D3DDEVCAPS_TLVERTEXVIDEOMEMORY`
+    * [x] ~~`D3DDEVCAPS_TEXTURESYSTEMMEMORY`~~
+    * [ ] `D3DDEVCAPS_TEXTUREVIDEOMEMORY`
+    * [ ] `D3DDEVCAPS_DRAWPRIMTLVERTEX`
+    * [ ] `D3DDEVCAPS_CANRENDERAFTERFLIP`
+    * [ ] `D3DDEVCAPS_TEXTURENONLOCALVIDMEM`
+    * [x] `D3DDEVCAPS_DRAWPRIMITIVES2`
+    * [x] ~~`D3DDEVCAPS_SEPARATETEXTUREMEMORIES`~~
+    * [x] `D3DDEVCAPS_DRAWPRIMITIVES2EX`
+    * [x] `D3DDEVCAPS_HWTRANSFORMANDLIGHT`
+    * [ ] `D3DDEVCAPS_CANBLTSYSTONONLOCAL`
+    * [x] `D3DDEVCAPS_HWRASTERIZATION`
+    * [ ] `D3DDEVCAPS_PUREDEVICE`
+    * [x] ~~`D3DDEVCAPS_QUINTICRTPATCHES`~~
+    * [x] ~~`D3DDEVCAPS_RTPATCHES`~~
+    * [x] ~~`D3DDEVCAPS_RTPATCHHANDLEZERO`~~
+    * [x] ~~`D3DDEVCAPS_NPATCHES`~~
   * [ ] PrimitiveMiscCaps
+    * [x] `D3DPMISCCAPS_MASKZ`
+    * [x] `D3DPMISCCAPS_CULLNONE`
+    * [x] `D3DPMISCCAPS_CULLCW`
+    * [x] `D3DPMISCCAPS_CULLCCW`
+    * [ ] `D3DPMISCCAPS_COLORWRITEENABLE`
+    * [x] ~~`D3DPMISCCAPS_CLIPPLANESCALEDPOINTS`~~
+    * [x] ~~`D3DPMISCCAPS_CLIPTLVERTS`~~
+    * [ ] `D3DPMISCCAPS_TSSARGTEMP`
+    * [ ] `D3DPMISCCAPS_BLENDOP`
+    * [x] ~~`D3DPMISCCAPS_NULLREFERENCE`~~
+    * [ ] `D3DPMISCCAPS_INDEPENDENTWRITEMASKS`
+    * [ ] `D3DPMISCCAPS_PERSTAGECONSTANT`
+    * [ ] `D3DPMISCCAPS_FOGANDSPECULARALPHA`
+    * [ ] `D3DPMISCCAPS_SEPARATEALPHABLEND`
+    * [ ] `D3DPMISCCAPS_MRTINDEPENDENTBITDEPTHS`
+    * [ ] `D3DPMISCCAPS_MRTPOSTPIXELSHADERBLENDING`
+    * [ ] `D3DPMISCCAPS_FOGVERTEXCLAMPED`
   * [ ] RasterCaps
     * [x] `D3DPRASTERCAPS_DITHER`
     * [x] `D3DPRASTERCAPS_ZTEST`
@@ -345,11 +399,25 @@
     * [ ] `D3DPRASTERCAPS_SLOPESCALEDEPTHBIAS`
     * [ ] `D3DPRASTERCAPS_DEPTHBIAS`
     * [ ] `D3DPRASTERCAPS_MULTISAMPLE_TOGGLE`
-  * [ ] ZCmpCaps
-  * [ ] SrcBlendCaps
+  * [x] ZCmpCaps
+  * [x] SrcBlendCaps
   * [ ] DestBlendCaps
-  * [ ] AlphaCmpCaps
-  * [ ] ShadeCaps
+    * [ ] `D3DPBLENDCAPS_ZERO`
+    * [ ] `D3DPBLENDCAPS_ONE`
+    * [ ] `D3DPBLENDCAPS_SRCCOLOR`
+    * [ ] `D3DPBLENDCAPS_INVSRCCOLOR`
+    * [ ] `D3DPBLENDCAPS_SRCALPHA`
+    * [ ] `D3DPBLENDCAPS_INVSRCALPHA`
+    * [ ] `D3DPBLENDCAPS_DESTALPHA`
+    * [ ] `D3DPBLENDCAPS_INVDESTALPHA`
+    * [ ] `D3DPBLENDCAPS_DESTCOLOR`
+    * [ ] `D3DPBLENDCAPS_INVDESTCOLOR`
+    * [ ] `D3DPBLENDCAPS_SRCALPHASAT`
+    * [ ] `D3DPBLENDCAPS_BOTHSRCALPHA`
+    * [ ] `D3DPBLENDCAPS_BOTHINVSRCALPHA`
+    * [ ] `D3DPBLENDCAPS_BLENDFACTOR`
+  * [x] AlphaCmpCaps
+  * [x] ShadeCaps
   * [ ] TextureCaps
     * [x] D3DPTEXTURECAPS_PERSPECTIVE
     * [x] ~~D3DPTEXTURECAPS_POW2~~
@@ -381,7 +449,31 @@
     * [x] ~~D3DPTFILTERCAPS_MAGFPYRAMIDALQUAD~~
     * [x] ~~D3DPTFILTERCAPS_MAGFGAUSSIANQUAD~~
   * [ ] CubeTextureFilterCaps
+    * [ ] D3DPTFILTERCAPS_MINFPOINT
+    * [ ] D3DPTFILTERCAPS_MINFLINEAR
+    * [ ] D3DPTFILTERCAPS_MINFANISOTROPIC
+    * [x] ~~D3DPTFILTERCAPS_MINFPYRAMIDALQUAD~~
+    * [x] ~~D3DPTFILTERCAPS_MINFGAUSSIANQUAD~~
+    * [ ] D3DPTFILTERCAPS_MIPFPOINT
+    * [ ] D3DPTFILTERCAPS_MIPFLINEAR
+    * [ ] D3DPTFILTERCAPS_MAGFPOINT
+    * [ ] D3DPTFILTERCAPS_MAGFLINEAR
+    * [ ] D3DPTFILTERCAPS_MAGFANISOTROPIC
+    * [x] ~~D3DPTFILTERCAPS_MAGFPYRAMIDALQUAD~~
+    * [x] ~~D3DPTFILTERCAPS_MAGFGAUSSIANQUAD~~
   * [ ] VolumeTextureFilterCaps
+    * [ ] D3DPTFILTERCAPS_MINFPOINT
+    * [ ] D3DPTFILTERCAPS_MINFLINEAR
+    * [ ] D3DPTFILTERCAPS_MINFANISOTROPIC
+    * [x] ~~D3DPTFILTERCAPS_MINFPYRAMIDALQUAD~~
+    * [x] ~~D3DPTFILTERCAPS_MINFGAUSSIANQUAD~~
+    * [ ] D3DPTFILTERCAPS_MIPFPOINT
+    * [ ] D3DPTFILTERCAPS_MIPFLINEAR
+    * [ ] D3DPTFILTERCAPS_MAGFPOINT
+    * [ ] D3DPTFILTERCAPS_MAGFLINEAR
+    * [ ] D3DPTFILTERCAPS_MAGFANISOTROPIC
+    * [x] ~~D3DPTFILTERCAPS_MAGFPYRAMIDALQUAD~~
+    * [x] ~~D3DPTFILTERCAPS_MAGFGAUSSIANQUAD~~
   * [ ] TextureAddressCaps
     * [x] D3DPTADDRESSCAPS_WRAP
     * [x] D3DPTADDRESSCAPS_MIRROR
@@ -390,7 +482,19 @@
     * [x] D3DPTADDRESSCAPS_INDEPENDENTUV
     * [ ] D3DPTADDRESSCAPS_MIRRORONCE
   * [ ] VolumeTextureAddressCaps
+    * [ ] D3DPTADDRESSCAPS_WRAP
+    * [ ] D3DPTADDRESSCAPS_MIRROR
+    * [ ] D3DPTADDRESSCAPS_CLAMP
+    * [ ] D3DPTADDRESSCAPS_BORDER
+    * [ ] D3DPTADDRESSCAPS_INDEPENDENTUV
+    * [ ] D3DPTADDRESSCAPS_MIRRORONCE
   * [ ] LineCaps
+    * [ ] `D3DLINECAPS_TEXTURE`
+    * [ ] `D3DLINECAPS_ZTEST`
+    * [ ] `D3DLINECAPS_BLEND`
+    * [ ] `D3DLINECAPS_ALPHACMP`
+    * [ ] `D3DLINECAPS_FOG`
+    * [x] ~~`D3DLINECAPS_ANTIALIAS`~~
   * [ ] MaxTextureWidth
   * [ ] MaxTextureHeight
   * [ ] MaxVolumeExtent
@@ -404,11 +508,57 @@
   * [ ] GuardBandBottom
   * [ ] ExtentsAdjust
   * [ ] StencilCaps
+    * [ ] `D3DSTENCILCAPS_KEEP`
+    * [ ] `D3DSTENCILCAPS_ZERO`
+    * [ ] `D3DSTENCILCAPS_REPLACE`
+    * [ ] `D3DSTENCILCAPS_INCRSAT`
+    * [ ] `D3DSTENCILCAPS_DECRSAT`
+    * [ ] `D3DSTENCILCAPS_INVERT`
+    * [ ] `D3DSTENCILCAPS_INCR`
+    * [ ] `D3DSTENCILCAPS_DECR`
+    * [ ] `D3DSTENCILCAPS_TWOSIDED`
   * [ ] FVFCaps
+    * [ ] `D3DFVFCAPS_TEXCOORDCOUNTMASK`
+    * [ ] `D3DFVFCAPS_DONOTSTRIPELEMENTS`
+    * [ ] `D3DFVFCAPS_PSIZE`
   * [ ] TextureOpCaps
+    * [ ] `D3DTEXOPCAPS_DISABLE`
+    * [ ] `D3DTEXOPCAPS_SELECTARG1`
+    * [ ] `D3DTEXOPCAPS_SELECTARG2`
+    * [ ] `D3DTEXOPCAPS_MODULATE`
+    * [ ] `D3DTEXOPCAPS_MODULATE2X`
+    * [ ] `D3DTEXOPCAPS_MODULATE4X`
+    * [ ] `D3DTEXOPCAPS_ADD`
+    * [ ] `D3DTEXOPCAPS_ADDSIGNED`
+    * [ ] `D3DTEXOPCAPS_ADDSIGNED2X`
+    * [ ] `D3DTEXOPCAPS_SUBTRACT`
+    * [ ] `D3DTEXOPCAPS_ADDSMOOTH`
+    * [ ] `D3DTEXOPCAPS_BLENDDIFFUSEALPHA`
+    * [ ] `D3DTEXOPCAPS_BLENDTEXTUREALPHA`
+    * [ ] `D3DTEXOPCAPS_BLENDFACTORALPHA`
+    * [ ] `D3DTEXOPCAPS_BLENDTEXTUREALPHAPM`
+    * [ ] `D3DTEXOPCAPS_BLENDCURRENTALPHA`
+    * [ ] `D3DTEXOPCAPS_PREMODULATE`
+    * [ ] `D3DTEXOPCAPS_MODULATEALPHA_ADDCOLOR`
+    * [ ] `D3DTEXOPCAPS_MODULATECOLOR_ADDALPHA`
+    * [ ] `D3DTEXOPCAPS_MODULATEINVALPHA_ADDCOLOR`
+    * [ ] `D3DTEXOPCAPS_MODULATEINVCOLOR_ADDALPHA`
+    * [ ] `D3DTEXOPCAPS_BUMPENVMAP`
+    * [ ] `D3DTEXOPCAPS_BUMPENVMAPLUMINANCE`
+    * [ ] `D3DTEXOPCAPS_DOTPRODUCT3`
+    * [ ] `D3DTEXOPCAPS_MULTIPLYADD`
+    * [ ] `D3DTEXOPCAPS_LERP`
   * [ ] MaxTextureBlendStages
   * [ ] MaxSimultaneousTextures
   * [ ] VertexProcessingCaps
+    * [ ] `D3DVTXPCAPS_TEXGEN`
+    * [ ] `D3DVTXPCAPS_MATERIALSOURCE7`
+    * [ ] `D3DVTXPCAPS_DIRECTIONALLIGHTS`
+    * [ ] `D3DVTXPCAPS_POSITIONALLIGHTS`
+    * [ ] `D3DVTXPCAPS_LOCALVIEWER`
+    * [ ] `D3DVTXPCAPS_TWEENING`
+    * [ ] `D3DVTXPCAPS_TEXGEN_SPHEREMAP`
+    * [ ] `D3DVTXPCAPS_NO_TEXGEN_NONLOCALVIEWER`
   * [ ] MaxActiveLights
   * [ ] MaxUserClipPlanes
   * [ ] MaxVertexBlendMatrices
@@ -431,16 +581,56 @@
     * [ ] D3DDEVCAPS2_PRESAMPLEDDMAPNPATCH
     * [ ] D3DDEVCAPS2_VERTEXELEMENTSCANSHARESTREAMOFFSET
   * [ ] MaxNpatchTessellationLevel
-  * [ ] Reserved5
   * [ ] MasterAdapterOrdinal
   * [ ] AdapterOrdinalInGroup
   * [ ] NumberOfAdaptersInGroup
   * [ ] DeclTypes
+    * [ ] `D3DDTCAPS_UBYTE4`
+    * [ ] `D3DDTCAPS_UBYTE4N`
+    * [ ] `D3DDTCAPS_SHORT2N`
+    * [ ] `D3DDTCAPS_SHORT4N`
+    * [ ] `D3DDTCAPS_USHORT2N`
+    * [ ] `D3DDTCAPS_USHORT4N`
+    * [ ] `D3DDTCAPS_UDEC3`
+    * [ ] `D3DDTCAPS_DEC3N`
+    * [ ] `D3DDTCAPS_FLOAT16_2`
+    * [ ] `D3DDTCAPS_FLOAT16_4`
   * [ ] NumSimultaneousRTs
   * [ ] StretchRectFilterCaps
+    * [ ] `D3DPTFILTERCAPS_MINFPOINT`
+    * [ ] `D3DPTFILTERCAPS_MAGFPOINT`
+    * [ ] `D3DPTFILTERCAPS_MINFLINEAR`
+    * [ ] `D3DPTFILTERCAPS_MAGFLINEAR`
   * [ ] VS20Caps
+    * [ ] Caps
+      * [ ] `D3DVS20CAPS_PREDICATION`
+    * [ ] DynamicFlowControlDepth
+    * [ ] NumTemps
+    * [ ] StaticFlowControlDepth
   * [ ] PS20Caps
+    * [ ] Caps
+      * [ ] `D3DPS20CAPS_ARBITRARYSWIZZLE`
+      * [ ] `D3DPS20CAPS_GRADIENTINSTRUCTIONS`
+      * [ ] `D3DPS20CAPS_PREDICATION`
+      * [ ] `D3DPS20CAPS_NODEPENDENTREADLIMIT`
+      * [ ] `D3DPS20CAPS_NOTEXINSTRUCTIONLIMIT`
+    * [ ] DynamicFlowControlDepth
+    * [ ] NumTemps
+    * [ ] StaticFlowControlDepth
+    * [ ] NumInstructionSlots
   * [ ] VertexTextureFilterCaps
+    * [ ] D3DPTFILTERCAPS_MINFPOINT
+    * [ ] D3DPTFILTERCAPS_MINFLINEAR
+    * [x] ~~D3DPTFILTERCAPS_MINFANISOTROPIC~~
+    * [x] ~~D3DPTFILTERCAPS_MINFPYRAMIDALQUAD~~
+    * [x] ~~D3DPTFILTERCAPS_MINFGAUSSIANQUAD~~
+    * [x] ~~D3DPTFILTERCAPS_MIPFPOINT~~
+    * [x] ~~D3DPTFILTERCAPS_MIPFLINEAR~~
+    * [ ] D3DPTFILTERCAPS_MAGFPOINT
+    * [ ] D3DPTFILTERCAPS_MAGFLINEAR
+    * [x] ~~D3DPTFILTERCAPS_MAGFANISOTROPIC~~
+    * [x] ~~D3DPTFILTERCAPS_MAGFPYRAMIDALQUAD~~
+    * [x] ~~D3DPTFILTERCAPS_MAGFGAUSSIANQUAD~~
   * [ ] MaxVShaderInstructionsExecuted
   * [ ] MaxPShaderInstructionsExecuted
   * [ ] MaxVertexShader30InstructionSlots
@@ -451,9 +641,12 @@
 * [x] BeginScene
 * [ ] BeginStateBlock
 * [ ] Clear
-  * `Count` && `pRects`
-  * `Z` validation
-  * `Stencil` validation
+  * [ ] Count
+  * [ ] pRects
+  * [x] Flags
+  * [x] Color
+  * [x] Z
+  * [x] Stencil
 * [ ] ColorFill
 * [ ] CreateAdditionalSwapChain
 * [ ] CreateCubeTexture
@@ -483,8 +676,7 @@
 * [ ] DeletePatch
 * [ ] DrawIndexedPrimitive
 * [x] ~~DrawIndexedPrimitiveUP~~
-* [ ] DrawPrimitive
-  * `StartVertex` && `PrimitiveCount` validation
+* [x] DrawPrimitive
 * [x] ~~DrawPrimitiveUP~~
 * [ ] DrawRectPatch
 * [ ] DrawTriPatch
@@ -737,6 +929,20 @@
   * `D3DTSS_RESULTARG`
   * `D3DTSS_CONSTANT`
 * [ ] SetTransform
+  * [ ] State
+    * [x] `D3DTS_VIEW`
+    * [x] `D3DTS_PROJECTION`
+    * [x] `D3DTS_TEXTURE0`
+    * [ ] `D3DTS_TEXTURE1`
+    * [ ] `D3DTS_TEXTURE2`
+    * [ ] `D3DTS_TEXTURE3`
+    * [ ] `D3DTS_TEXTURE4`
+    * [ ] `D3DTS_TEXTURE5`
+    * [ ] `D3DTS_TEXTURE6`
+    * [ ] `D3DTS_TEXTURE7`
+    * [x] `D3DTS_WORLDMATRIX` (0)
+    * [ ] `D3DTS_WORLDMATRIX` (1-255)
+  * [x] pMatrix
 * [ ] SetVertexDeclaration
 * [ ] SetVertexShader
 * [ ] SetVertexShaderConstantB
@@ -749,6 +955,20 @@
 * [ ] UpdateSurface
 * [ ] UpdateTexture
 * [ ] ValidateDevice
+
+# IDirect3DSwapChain9
+* [ ] GetBackBuffer
+* [ ] GetDevice
+* [ ] GetDisplayMode
+* [ ] GetFrontBufferData
+* [ ] GetPresentParameters
+* [ ] GetRasterStatus
+* [ ] Present
+  * [ ] pSourceRect
+  * [ ] pDestRect
+  * [x] ~~hDestWindowOverride~~
+  * [ ] pDirtyRegion
+  * [ ] dwFlags
 
 # Vertex Buffer
 ## Locking
@@ -784,9 +1004,6 @@
 # IDirect3DVertexBuffer9
 
 # IDirect3DIndexBuffer9
-TODO
-
-# IDirect3DSwapChain9
 TODO
 
 # IDirect3DSurface9
