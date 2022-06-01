@@ -474,13 +474,7 @@
     * [ ] D3DPTFILTERCAPS_MAGFANISOTROPIC
     * [x] ~~D3DPTFILTERCAPS_MAGFPYRAMIDALQUAD~~
     * [x] ~~D3DPTFILTERCAPS_MAGFGAUSSIANQUAD~~
-  * [ ] TextureAddressCaps
-    * [x] D3DPTADDRESSCAPS_WRAP
-    * [x] D3DPTADDRESSCAPS_MIRROR
-    * [x] D3DPTADDRESSCAPS_CLAMP
-    * [ ] D3DPTADDRESSCAPS_BORDER
-    * [x] D3DPTADDRESSCAPS_INDEPENDENTUV
-    * [ ] D3DPTADDRESSCAPS_MIRRORONCE
+  * [x] TextureAddressCaps
   * [ ] VolumeTextureAddressCaps
     * [ ] D3DPTADDRESSCAPS_WRAP
     * [ ] D3DPTADDRESSCAPS_MIRROR
@@ -893,13 +887,26 @@
       * [x] ~~`D3DSHADE_PHONG`~~
 * [ ] SetRenderTarget
 * [ ] SetSamplerState
-  * `Sampler`
-  * `D3DSAMP_BORDERCOLOR`
-  * `D3DSAMP_MIPMAPLODBIAS`
-  * `D3DSAMP_MAXMIPLEVEL`
-  * `D3DSAMP_SRGBTEXTURE`
-  * `D3DSAMP_ELEMENTINDEX`
-  * `D3DSAMP_DMAPOFFSET`
+  * [ ] Sampler
+    * [x] `0`
+    * [ ] `1-15`
+  * [ ] Type
+    * [x] `D3DSAMP_ADDRESSU`
+    * [x] `D3DSAMP_ADDRESSV`
+    * [x] `D3DSAMP_ADDRESSW`
+    * [x] `D3DSAMP_BORDERCOLOR`
+    * [x] `D3DSAMP_MAGFILTER`
+    * [x] `D3DSAMP_MINFILTER`
+    * [x] `D3DSAMP_MIPFILTER`
+    * [ ] `D3DSAMP_MIPMAPLODBIAS`
+    * [ ] `D3DSAMP_MAXMIPLEVEL`
+    * [x] `D3DSAMP_MAXANISOTROPY`
+    * [ ] `D3DSAMP_SRGBTEXTURE`
+    * [ ] `D3DSAMP_ELEMENTINDEX`
+    * [ ] `D3DSAMP_DMAPOFFSET`
+  * [ ] Value
+    * [x] ~~`D3DTEXF_PYRAMIDALQUAD`~~
+    * [x] ~~`D3DTEXF_GAUSSIANQUAD`~~
 * [ ] SetScissorRect
 * [x] ~~SetSoftwareVertexProcessing~~
 * [ ] SetStreamSource
@@ -907,7 +914,10 @@
   * `Stride` non FVF (programmable pipeline)
 * [ ] SetStreamSourceFreq
 * [ ] SetTexture
-  * `Stage`
+  * [ ] Sampler
+    * [x] `0`
+    * [ ] `1-15`
+  * [x] pTexture
 * [ ] SetTextureStageState
   * `Stage`
   * `D3DTSS_COLOROP`
@@ -970,6 +980,31 @@
   * [ ] pDirtyRegion
   * [ ] dwFlags
 
+# IDirect3DResource9
+* [ ] FreePrivateData
+* [ ] GetDevice
+* [ ] GetPriority
+* [ ] GetPrivateData
+* [ ] GetType
+* [ ] PreLoad
+* [ ] SetPriority
+* [ ] SetPrivateData
+
+# IDirect3DBaseTexture9
+* [ ] GenerateMipSubLevels
+* [ ] GetAutGenFilterType
+* [ ] GetLevelCount
+* [ ] GetLOD
+* [ ] SetAutGenFilterType
+* [ ] SetLOD
+
+# IDirect3DTexture9
+* [ ] AddDirtyRect
+* [ ] GetLevelDesc
+* [ ] GetSurfaceLevel
+* [ ] LockRect
+* [ ] UnlockRect
+
 # Vertex Buffer
 ## Locking
 ### TODO
@@ -1007,9 +1042,6 @@
 TODO
 
 # IDirect3DSurface9
-TODO
-
-# IDirect3DTexture9
 TODO
 
 # IDirect3DCubeTexture9
