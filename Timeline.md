@@ -9,7 +9,7 @@
 * (2002-12-16) Direct3D 9.0
 * (2003-03-26) Direct3D 9.0a
 * (2003-07-23) Direct3D 9.0b
-* (2003-07-23) EGL 1.0
+* (2003-07-28) EGL 1.0
 * (2003-07-28) OpenGL ES 1.0
 * (2003-07-29) OpenGL 1.5
 * (2004-04-14) Nvidia GeForce 6 Series
