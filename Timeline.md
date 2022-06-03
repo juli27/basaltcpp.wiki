@@ -2,8 +2,10 @@
 * (1997-03-04) OpenGL 1.1
 * (1998-03-16) OpenGL 1.2
 * (1998-10-14) OpenGL 1.2.1
-* (2000-11-??) Direct3D 8.0
+* (2000-11-10) Direct3D 8.0
+* (2001-01-25) Direct3D 8.0a
 * (2001-08-14) OpenGL 1.3
+* (2001-11-09) Direct3D 8.1
 * (2002-07-18) ATI Radeon R300 series
 * (2002-07-24) OpenGL 1.4
 * (2002-12-16) Direct3D 9.0
@@ -62,6 +64,7 @@
 * (2014-04-08) Windows 8.1 Update
 * (2014-08-11) OpenGL 4.5
 * (2014-09-18) Nvidia GeForce 900 series
+* (2015-05-15) Rust 1.0
 * (2015-06-16) AMD Radeon Rx 300 series
 * (2015-07-29) Windows 10 TH1 1507
 * (2015-08-10) OpenGL ES 3.2
