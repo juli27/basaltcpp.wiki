@@ -435,19 +435,11 @@
     * [x] ~~D3DPTEXTURECAPS_CUBEMAP_POW2~~
     * [x] ~~D3DPTEXTURECAPS_VOLUMEMAP_POW2~~
     * [ ] D3DPTEXTURECAPS_NOPROJECTEDBUMPENV
-  * [ ] TextureFilterCaps
-    * [x] D3DPTFILTERCAPS_MINFPOINT
-    * [x] D3DPTFILTERCAPS_MINFLINEAR
-    * [ ] D3DPTFILTERCAPS_MINFANISOTROPIC
-    * [x] ~~D3DPTFILTERCAPS_MINFPYRAMIDALQUAD~~
-    * [x] ~~D3DPTFILTERCAPS_MINFGAUSSIANQUAD~~
-    * [x] D3DPTFILTERCAPS_MIPFPOINT
-    * [x] D3DPTFILTERCAPS_MIPFLINEAR
-    * [x] D3DPTFILTERCAPS_MAGFPOINT
-    * [x] D3DPTFILTERCAPS_MAGFLINEAR
-    * [ ] D3DPTFILTERCAPS_MAGFANISOTROPIC
-    * [x] ~~D3DPTFILTERCAPS_MAGFPYRAMIDALQUAD~~
-    * [x] ~~D3DPTFILTERCAPS_MAGFGAUSSIANQUAD~~
+  * [x] TextureFilterCaps
+    * [x] ~~`D3DPTFILTERCAPS_MINFPYRAMIDALQUAD`~~
+    * [x] ~~`D3DPTFILTERCAPS_MINFGAUSSIANQUAD`~~
+    * [x] ~~`D3DPTFILTERCAPS_MAGFPYRAMIDALQUAD`~~
+    * [x] ~~`D3DPTFILTERCAPS_MAGFGAUSSIANQUAD`~~
   * [ ] CubeTextureFilterCaps
     * [ ] D3DPTFILTERCAPS_MINFPOINT
     * [ ] D3DPTFILTERCAPS_MINFLINEAR
@@ -990,6 +982,14 @@
 * [ ] SetPriority
 * [ ] SetPrivateData
 
+# IDirect3DSurface9
+* [ ] GetContainer
+* [ ] GetDC
+* [ ] GetDesc
+* [ ] LockRect
+* [ ] ReleaseDC
+* [ ] UnlockRect
+
 # IDirect3DBaseTexture9
 * [ ] GenerateMipSubLevels
 * [ ] GetAutGenFilterType
@@ -1039,9 +1039,6 @@
 # IDirect3DVertexBuffer9
 
 # IDirect3DIndexBuffer9
-TODO
-
-# IDirect3DSurface9
 TODO
 
 # IDirect3DCubeTexture9
