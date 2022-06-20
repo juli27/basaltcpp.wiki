@@ -1,7 +1,7 @@
 # ATI/AMD
-Architecture | Direct3D | Shader Model | OpenGL | OpenCL | Vulkan | Memory | Used | IHV Support
--------------|----------|--------------|--------|--------|--------|-------------|------|------------
-R300 Series | 9.0 | 2.0 | 2.0 (no NPOT) | n/a | n/a | 64-256 MiB | 2002 - 2004 | ❌
+Architecture | Direct3D | SM  | OpenGL        | OpenCL | Vulkan | Memory     | Used        | IHV Support
+-------------|----------|-----|---------------|--------|--------|------------|-------------|------------
+R300 Series  | 9.0      | 2.0 | 2.0 (no NPOT) | n/a    | n/a    | 64-256 MiB | 2002 - 2004 | ❌
 R400 Series | 9.0b | 2.0b | 2.1 (no NPOT)
 R500 Fudo | 9.0c (9_3) | 3.0 | 2.0 | n/a | n/a | 64 MiB | 2005 - 2007 | ❌
 TeraScale (a) | 10.0 (10_0) | 4.0 | 3.3 | n/a | n/a | 256 MiB | 2007 - 2009 | ❌
@@ -17,6 +17,12 @@ GCN 5.0 | 12.0 (12_1) | 6.4 | 4.6 | 2.0 | 1.2 | 4 GiB | 2017 - 2020 | ✔️
 GCN 5.1 | 12.0 (12_1) | 6.4 | 4.6 | 2.0 | 1.2 | 16 GiB | 2018 - 2020 | ✔️
 RDNA 1.0 | 12.0 (12_1) | 6.5 | 4.6 | 2.0 | 1.2 | 3 GiB | 2019 - 2020 | ✔️
 
+## Notes
+### R300 Series
+* FP24 precision
+* GLSL since Catalyst 3.10
+
+### Others
 * TeraScale (a): **ATI**: R600, RV610, RV630, M72, M74, M76
 * TeraScale (b): **ATI**: R680, RV620, RV635, RV670, M82, M86, M88; **AMD**: RV670
 * TeraScale (c): **ATI**: R700, RV710, RV711, RV730, RV740, RV770, RV790, M92, M96, M97, M98; **AMD**: RV711, RV770
@@ -34,9 +40,9 @@ RDNA 1.0 | 12.0 (12_1) | 6.5 | 4.6 | 2.0 | 1.2 | 3 GiB | 2019 - 2020 | ✔️
 * RDNA 1.0: Navi 10, Navi 12, Navi 14
 
 # Nvidia
-Architecture | Direct3D | Shader Model | OpenGL | OpenCL | Vulkan | Min. Memory | Used | IHV Support
--------------|----------|--------------|--------|--------|--------|-------------|------|------------
-Curie | 9.0c / 11.0 (9_3) | 3.0 | 2.1 | n/a | n/a | 128 MiB | 2004 - 2007 | ❌
+Architecture | Direct3D          | SM  | OpenGL | OpenCL | Vulkan | Memory      | Used        | IHV Support
+-------------|-------------------|-----|--------|--------|--------|-------------|-------------|------------
+Curie        | 9.0c / 11.0 (9_3) | 3.0 | 2.1    | n/a    | n/a    | 128-256 MiB | 2004 - 2007 | ❌
 Tesla | 10.0 (10_0) | 4.0 | 2.1 | n/a | n/a | 640 MiB | 2006 |
 Fermi | 12.0 (11_0) | 5.1 | 4.6 | 1.1 | n/a | 512 MiB | 2010 - 2015 | ❌
 Kepler | 12.0 (11_0) | 5.1 | 4.6 | 1.2 | 1.1 | 1 GiB | 2012 - 2015 | desktop: ✔️ mobile: ❌
