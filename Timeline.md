@@ -48,6 +48,7 @@
 * (2010-07-26) OpenGL 4.1
 * (2010-10-22) AMD Radeon HD 6000 series
 * (2011-02-22) Windows 7 SP1
+* (2011-03-03) WebGL 1.0
 * (2011-08-08) OpenGL 4.2
 * (2012-01-09) AMD Radeon HD 7000 series
 * (2012-03-22) Nvidia GeForce 600 series
@@ -73,6 +74,7 @@
 * (2016-05-27) Nvidia GeForce 10 series
 * (2016-06-29) AMD Radeon RX 400 series
 * (2016-08-02) Windows 10 RS1 1607
+* (2017-02-27) WebGL 2.0
 * (2017-04-05) Windows 10 RS2 1703
 * (2017-04-18) AMD Radeon RX 500 series
 * (2017-07-31) OpenGL 4.6
