@@ -183,3 +183,18 @@
 * [ ] 2001-02-16: `GL_NV_texture_shader2`
 * [ ] 2001-04-13: `GL_NV_vertex_array_range2`
 * [ ] 2001-03-14: `GL_NV_vertex_program`
+* [ ] ~~1998-03-10: `GL_SGIX_texture_coordinate_clamp`~~ (no impl)
+* [ ] 2001-06-13: `WGL_ARB_render_texture`
+* [ ] ~~2001-07-11: `GL_OML_interlace`~~ (no impl)
+* [ ] ~~2001-07-11: `GL_OML_subsample`~~ (no impl)
+* [ ] ~~2001-07-11: `GL_OML_resample`~~ (no impl)
+* [ ] ~~2001-07-11: `WGL_OML_sync_control`~~ (no impl)
+* [ ] 2001-09-04: `GL_NV_copy_depth_to_color`
+* [ ] 2001-08-21: `GL_ATI_envmap_bumpmap`
+* [ ] 2001-08-21: `GL_ATI_fragment_shader`
+* [ ] ~~2001-08-21: `GL_ATI_pn_triangles`~~ (no impl)
+* [ ] ~~2001-08-15: `GL_ATI_vertex_array_object`~~ (no impl)
+* [ ] ~~2001-08-20: `GL_EXT_vertex_shader`~~ (no impl)
+* [ ] ~~2001-08-07: `GL_ATI_vertex_streams`~~ (no impl)
+
+# OpenGL 1.3
