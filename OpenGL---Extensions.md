@@ -183,18 +183,53 @@
 * [ ] 2001-02-16: `GL_NV_texture_shader2`
 * [ ] 2001-04-13: `GL_NV_vertex_array_range2`
 * [ ] 2001-03-14: `GL_NV_vertex_program`
-* [ ] ~~1998-03-10: `GL_SGIX_texture_coordinate_clamp`~~ (no impl)
+* [x] ~~1998-03-10: `GL_SGIX_texture_coordinate_clamp`~~ (no impl)
 * [ ] 2001-06-13: `WGL_ARB_render_texture`
-* [ ] ~~2001-07-11: `GL_OML_interlace`~~ (no impl)
-* [ ] ~~2001-07-11: `GL_OML_subsample`~~ (no impl)
-* [ ] ~~2001-07-11: `GL_OML_resample`~~ (no impl)
-* [ ] ~~2001-07-11: `WGL_OML_sync_control`~~ (no impl)
+* [x] ~~2001-07-11: `GL_OML_interlace`~~ (no impl)
+* [x] ~~2001-07-11: `GL_OML_subsample`~~ (no impl)
+* [x] ~~2001-07-11: `GL_OML_resample`~~ (no impl)
+* [x] ~~2001-07-11: `WGL_OML_sync_control`~~ (no impl)
 * [ ] 2001-09-04: `GL_NV_copy_depth_to_color`
 * [ ] 2001-08-21: `GL_ATI_envmap_bumpmap`
 * [ ] 2001-08-21: `GL_ATI_fragment_shader`
-* [ ] ~~2001-08-21: `GL_ATI_pn_triangles`~~ (no impl)
-* [ ] ~~2001-08-15: `GL_ATI_vertex_array_object`~~ (no impl)
-* [ ] ~~2001-08-20: `GL_EXT_vertex_shader`~~ (no impl)
-* [ ] ~~2001-08-07: `GL_ATI_vertex_streams`~~ (no impl)
+* [x] ~~2001-08-21: `GL_ATI_pn_triangles`~~ (no impl)
+* [x] ~~2001-08-15: `GL_ATI_vertex_array_object`~~ (no impl)
+* [x] ~~2001-08-20: `GL_EXT_vertex_shader`~~ (no impl)
+* [x] ~~2001-08-07: `GL_ATI_vertex_streams`~~ (no impl)
+* [x] ~~2000-04-17: `WGL_I3D_digital_video_control`~~ (no impl)
+* [x] ~~2000-04-17: `WGL_I3D_gamma`~~ (no impl)
+* [ ] 2000-04-17: `WGL_I3D_genlock`
+* [x] ~~2000-04-18: `WGL_I3D_image_buffer`~~ (no impl)
+* [x] ~~1999-09-23: `WGL_I3D_swap_frame_lock`~~ (no impl)
+* [x] ~~2000-05-01: `WGL_I3D_swap_frame_usage`~~ (no impl)
+* [x] ~~2001-09-18: `GL_ATI_element_array`~~ (no impl)
 
 # OpenGL 1.3
+* [ ] 2001-10-16: `GL_ARB_texture_mirrored_repeat`
+* [ ] 2002-02-14: `GL_ARB_depth_texture`
+* [ ] 2002-02-14: `GL_ARB_shadow`
+* [ ] 2002-02-14: `GL_ARB_shadow_ambient`
+* [ ] 2002-02-14: `GL_ARB_window_pos`
+* [x] ~~2002-03-14: `GL_SUN_mesh_array`~~ (no impl)
+* [ ] 2002-03-13: `GL_SUN_slice_accum`
+* [ ] 2001-05-16: `GL_NV_multisample_filter_hint`
+* [ ] 2002-02-13: `GL_NV_depth_clamp`
+* [ ] 2002-02-06: `GL_NV_occlusion_query`
+* [ ] 2002-06-04: `GL_NV_point_sprite`
+* [ ] 2002-03-15: `WGL_NV_render_depth_texture`
+* [ ] 2002-03-15: `WGL_NV_render_texture_rectangle`
+* [ ] 2001-11-15: `GL_NV_texture_shader3`
+* [ ] 2001-11-28: `GL_NV_vertex_program1_1`
+* [ ] 2002-03-22: `GL_EXT_shadow_funcs`
+* [ ] 2001-10-25: `GL_EXT_stencil_two_side`
+* [ ] 2002-06-18: `GL_ARB_vertex_program`
+* [x] ~~2002-05-22: `GL_ATI_text_fragment_shader`~~ (no impl)
+* [x] ~~2002-08-27: `GL_APPLE_client_storage`~~ (no impl)
+* [x] ~~xxxx-xx-xx: `GL_APPLE_element_array`~~ (no impl)
+* [x] ~~2002-08-24: `GL_APPLE_fence`~~ (no impl)
+
+# OpenGL 1.4
+* [ ] 2002-09-18: `GL_ARB_fragment_program`
+* [x] ~~2002-09-23: `GL_APPLE_vertex_array_object`~~ (no impl)
+* [x] ~~2002-09-23: `GL_APPLE_vertex_array_range`~~ (no impl)
+* [x] ~~2002-09-19: `GL_APPLE_ycbcr_422`~~ (no impl)
