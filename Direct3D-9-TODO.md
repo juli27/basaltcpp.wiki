@@ -105,8 +105,8 @@
     * [ ] D3DRTYPE_TEXTURE
     * [ ] D3DRTYPE_VOLUMETEXTURE
     * [ ] D3DRTYPE_CUBETEXTURE
-    * [ ] D3DRTYPE_VERTEXBUFFER
-    * [ ] D3DRTYPE_INDEXBUFFER
+    * [x] ~~D3DRTYPE_VERTEXBUFFER~~
+    * [x] ~~D3DRTYPE_INDEXBUFFER~~
   * [ ] CheckFormat
     * [x] ~~D3DFMT_UNKNOWN~~
     * [ ] D3DFMT_R8G8B8
@@ -156,9 +156,9 @@
     * [ ] D3DFMT_D32F_LOCKABLE
     * [ ] D3DFMT_D24FS8
     * [ ] D3DFMT_L16
-    * [ ] D3DFMT_VERTEXDATA
-    * [ ] D3DFMT_INDEX16
-    * [ ] D3DFMT_INDEX32
+    * [x] ~~D3DFMT_VERTEXDATA~~
+    * [x] ~~D3DFMT_INDEX16~~
+    * [x] ~~D3DFMT_INDEX32~~
     * [ ] D3DFMT_Q16W16V16U16
     * [ ] D3DFMT_MULTI2_ARGB8
     * [ ] D3DFMT_R16F
@@ -638,6 +638,25 @@
 * [ ] CreateCubeTexture
 * [ ] CreateDepthStencilSurface
 * [ ] CreateIndexBuffer
+  * [x] Length
+  * [ ] Usage
+    * [x] `0`
+    * [ ] `D3DUSAGE_DONOTCLIP`
+    * [ ] `D3DUSAGE_DYNAMIC`
+    * [x] ~~`D3DUSAGE_NPATCHES`~~
+    * [ ] `D3DUSAGE_POINTS`
+    * [x] ~~`D3DUSAGE_RENDERTARGET`~~
+    * [x] ~~`D3DUSAGE_RTPATCHES`~~
+    * [x] ~~`D3DUSAGE_SOFTWAREPROCESSING`~~
+    * [ ] `D3DUSAGE_WRITEONLY`
+  * [x] Format
+  * [ ] Pool
+    * [ ] `D3DPOOL_DEFAULT`
+    * [x] `D3DPOOL_MANAGED`
+    * [ ] `D3DPOOL_SYSTEMMEM`
+    * [x] ~~`D3DPOOL_SCRATCH`~~
+  * [x] ppIndexBuffer
+  * [x] ~~pSharedHandle~~
 * [ ] CreateOffscreenPlainSurface
 * [ ] CreatePixelShader
 * [ ] CreateQuery
@@ -645,22 +664,32 @@
 * [ ] CreateStateBlock
 * [ ] CreateTexture
 * [ ] CreateVertexBuffer
-  * `D3DUSAGE_DONOTCLIP`
-  * `D3DUSAGE_DYNAMIC`
-  * `D3DUSAGE_POINTS`
-  * `D3DUSAGE_WRITEONLY` (D3DPOOL_DEFAULT only)
-  * `D3DFVF_XYZBn`
-  * `D3DFVF_XYZW` (programmable pipeline)
-  * `D3DFVF_LASTBETA_D3DCOLOR`
-  * `D3DFVF_LASTBETA_UBYTE4`
-  * FVF validation
-  * non FVF vertex buffers (programmable pipeline)
-  * `D3DPOOL`
+  * [x] Length
+  * [ ] Usage
+    * [x] `0`
+    * [ ] `D3DUSAGE_DONOTCLIP`
+    * [ ] `D3DUSAGE_DYNAMIC`
+    * [x] ~~`D3DUSAGE_NPATCHES`~~
+    * [ ] `D3DUSAGE_POINTS`
+    * [x] ~~`D3DUSAGE_RENDERTARGET`~~
+    * [x] ~~`D3DUSAGE_RTPATCHES`~~
+    * [x] ~~`D3DUSAGE_SOFTWAREPROCESSING`~~
+    * [ ] `D3DUSAGE_WRITEONLY`
+  * [ ] FVF
+    * [ ] `0`
+    * *See SetFVF*
+  * [ ] Pool
+    * [ ] `D3DPOOL_DEFAULT`
+    * [x] `D3DPOOL_MANAGED`
+    * [ ] `D3DPOOL_SYSTEMMEM`
+    * [x] ~~`D3DPOOL_SCRATCH`~~
+  * [x] ppVertexBuffer
+  * [x] ~~pSharedHandle~~
 * [ ] CreateVertexDeclaration
 * [ ] CreateVertexShader
 * [ ] CreateVolumeTexture
 * [ ] DeletePatch
-* [ ] DrawIndexedPrimitive
+* [x] DrawIndexedPrimitive
 * [x] ~~DrawIndexedPrimitiveUP~~
 * [x] DrawPrimitive
 * [x] ~~DrawPrimitiveUP~~
@@ -756,7 +785,7 @@
     * [ ] `D3DFVF_LASTBETA_UBYTE4`
     * [ ] `D3DFVF_LASTBETA_D3DCOLOR`
 * [ ] SetGammaRamp
-* [ ] SetIndices
+* [x] SetIndices
 * [ ] SetLight
   * `Specular`
 * [ ] SetMaterial
@@ -902,8 +931,14 @@
 * [ ] SetScissorRect
 * [x] ~~SetSoftwareVertexProcessing~~
 * [ ] SetStreamSource
-  * `StreamNumber` (programmable pipeline)
-  * `Stride` non FVF (programmable pipeline)
+  * [ ] StreamNumber
+    * [x] `0`
+    * [ ] others
+  * [x] pStreamData
+  * [x] OffsetInBytes
+  * [ ] Stride
+    * [x] FVF stride
+    * [ ] non FVF stride
 * [ ] SetStreamSourceFreq
 * [ ] SetTexture
   * [ ] Sampler
@@ -1005,41 +1040,33 @@
 * [ ] LockRect
 * [ ] UnlockRect
 
-# Vertex Buffer
-## Locking
-### TODO
-* `Flags`
-
-## storage types
-* `D3DPOOL_DEFAULT`
-  * lockable
-    * must flush and wait until device is done using the data
-* `D3DPOOL_DEFAULT` && `D3DUSAGE_DYNAMIC`
-  * lockable
-    * can use `D3DLOCK_DISCARD`, `D3DLOCK_NOOVERWRITE`
-* `D3DPOOL_MANAGED`
-  * lockable
-    * (?) must flush and wait until device is done using the data
-* `D3DPOOL_SYSTEMMEM`
-  * lockable
-    * (?) must flush and wait until device is done using the data
-* `D3DPOOL_SYSTEMMEM` && `D3DUSAGE_DYNAMIC`
-  * lockable
-    * can use `D3DLOCK_DISCARD`, `D3DLOCK_NOOVERWRITE`
-* `D3DPOOL_SCRATCH`
-  * lockable
-  * not accessible by device
-
-* access
-  * device read
-  * device write
-  * client read
-  * client write + frequency
-
 # IDirect3DVertexBuffer9
+* [x] GetDesc
+* [ ] Lock
+  * [x] OffsetToLock
+  * [x] SizeToLock
+  * [x] ppbData
+  * [ ] Flags
+    * [ ] `D3DLOCK_DISCARD`
+    * [x] ~~`D3DLOCK_NO_DIRTY_UPDATE`~~
+    * [ ] `D3DLOCK_NOOVERWRITE`
+    * [ ] `D3DLOCK_NOSYSLOCK`
+    * [ ] `D3DLOCK_READONLY`
+* [x] Unlock
 
 # IDirect3DIndexBuffer9
-TODO
+* [x] GetDesc
+* [ ] Lock
+  * [x] OffsetToLock
+  * [x] SizeToLock
+  * [x] ppbData
+  * [ ] Flags
+    * [ ] `D3DLOCK_DISCARD`
+    * [x] ~~`D3DLOCK_NO_DIRTY_UPDATE`~~
+    * [ ] `D3DLOCK_NOOVERWRITE`
+    * [ ] `D3DLOCK_NOSYSLOCK`
+    * [ ] `D3DLOCK_READONLY`
+* [x] Unlock
 
 # IDirect3DCubeTexture9
 TODO
