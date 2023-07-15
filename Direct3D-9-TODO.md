@@ -538,14 +538,14 @@
   * [ ] MaxSimultaneousTextures
   * [ ] VertexProcessingCaps
     * [ ] `D3DVTXPCAPS_TEXGEN`
-    * [ ] `D3DVTXPCAPS_MATERIALSOURCE7`
-    * [ ] `D3DVTXPCAPS_DIRECTIONALLIGHTS`
-    * [ ] `D3DVTXPCAPS_POSITIONALLIGHTS`
-    * [ ] `D3DVTXPCAPS_LOCALVIEWER`
+    * [x] `D3DVTXPCAPS_MATERIALSOURCE7`
+    * [x] `D3DVTXPCAPS_DIRECTIONALLIGHTS`
+    * [x] `D3DVTXPCAPS_POSITIONALLIGHTS`
+    * [x] `D3DVTXPCAPS_LOCALVIEWER`
     * [ ] `D3DVTXPCAPS_TWEENING`
     * [ ] `D3DVTXPCAPS_TEXGEN_SPHEREMAP`
     * [ ] `D3DVTXPCAPS_NO_TEXGEN_NONLOCALVIEWER`
-  * [ ] MaxActiveLights
+  * [x] MaxActiveLights
   * [ ] MaxUserClipPlanes
   * [ ] MaxVertexBlendMatrices
   * [ ] MaxVertexBlendMatrixIndex
@@ -742,8 +742,7 @@
 * [x] ~~GetVertexShaderConstantF~~
 * [x] ~~GetVertexShaderConstantI~~
 * [x] ~~GetViewport~~
-* [ ] LightEnable
-  * disable unused enabled lights in SetLights
+* [x] LightEnable
 * [ ] MultiplyTransform
 * [x] ~~Present~~
 * [ ] ProcessVertices
@@ -786,10 +785,8 @@
     * [ ] `D3DFVF_LASTBETA_D3DCOLOR`
 * [ ] SetGammaRamp
 * [x] SetIndices
-* [ ] SetLight
-  * `Specular`
-* [ ] SetMaterial
-  * `Specular` && `Power`
+* [x] SetLight
+* [x] SetMaterial
 * [ ] SetNPatchMode
 * [ ] SetPaletteEntries
 * [ ] SetPixelShader
@@ -813,7 +810,7 @@
     * [x] `D3DRS_DITHERENABLE`
     * [ ] `D3DRS_ALPHABLENDENABLE`
     * [x] `D3DRS_FOGENABLE`
-    * [ ] `D3DRS_SPECULARENABLE`
+    * [x] `D3DRS_SPECULARENABLE`
     * [x] `D3DRS_FOGCOLOR`
     * [x] `D3DRS_FOGTABLEMODE`
     * [x] `D3DRS_FOGSTART`
@@ -841,13 +838,13 @@
     * [x] `D3DRS_LIGHTING`
     * [ ] `D3DRS_AMBIENT`
     * [x] `D3DRS_FOGVERTEXMODE`
-    * [ ] `D3DRS_COLORVERTEX`
+    * [x] `D3DRS_COLORVERTEX`
     * [ ] `D3DRS_LOCALVIEWER`
-    * [ ] `D3DRS_NORMALIZENORMALS`
-    * [ ] `D3DRS_DIFFUSEMATERIALSOURCE`
-    * [ ] `D3DRS_SPECULARMATERIALSOURCE`
-    * [ ] `D3DRS_AMBIENTMATERIALSOURCE`
-    * [ ] `D3DRS_EMISSIVEMATERIALSOURCE`
+    * [x] `D3DRS_NORMALIZENORMALS`
+    * [x] `D3DRS_DIFFUSEMATERIALSOURCE`
+    * [x] `D3DRS_SPECULARMATERIALSOURCE`
+    * [x] `D3DRS_AMBIENTMATERIALSOURCE`
+    * [x] `D3DRS_EMISSIVEMATERIALSOURCE`
     * [ ] `D3DRS_VERTEXBLEND`
     * [ ] `D3DRS_CLIPPLANEENABLE`
     * [ ] `D3DRS_POINTSIZE`
