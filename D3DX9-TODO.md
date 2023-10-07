@@ -1,4 +1,7 @@
-# General
+# Math
+
+# Core
+Depends on: Math
 * [x] D3DXCheckVersion
 * [ ] D3DXCreateBuffer
 * [ ] D3DXCreateFont
@@ -7,7 +10,77 @@
 * [ ] D3DXCreateRenderToEnvMap
 * [ ] D3DXCreateRenderToSurface
 * [ ] D3DXCreateSprite
+* [ ] D3DXDebugMute
 * [ ] D3DXGetDriverLevel
+
+## ID3DXBuffer
+* [x] GetBufferPointer
+* [x] GetBufferSize
+
+## ID3DXLine
+* [ ] Begin
+* [ ] Draw
+* [ ] DrawTransform
+* [ ] End
+* [ ] GetAntialias
+* [ ] GetDevice
+* [ ] GetGLLines
+* [ ] GetPattern
+* [ ] GetPatternScale
+* [ ] GetWidth
+* [ ] OnLostDevice
+* [ ] OnResetDevice
+* [ ] SetAntialias
+* [ ] SetGLLines
+* [ ] SetPattern
+* [ ] SetPatternScale
+* [ ] SetWidth
+
+## ID3DXRenderToEnvMap
+* [ ] BeginCube
+* [ ] BeginHemisphere
+* [ ] BeginParabolic
+* [ ] BeginSphere
+* [ ] End
+* [ ] Face
+* [ ] GetDesc
+* [ ] GetDevice
+* [ ] OnLostDevice
+* [ ] OnResetDevice
+
+## ID3DXRenderToSurface
+* [ ] BeginScene
+* [ ] EndScene
+* [ ] GetDesc
+* [ ] GetDevice
+* [ ] OnLostDevice
+* [ ] OnResetDevice
+
+## ID3DXSprite
+* [ ] Begin
+* [ ] Draw
+* [ ] End
+* [ ] Flush
+* [ ] GetDevice
+* [ ] GetTransform
+* [ ] OnLostDevice
+* [ ] OnResetDevice
+* [ ] SetTransform
+* [ ] SetWorldViewLH
+* [ ] SetWorldViewRH
+
+## ID3DXFont
+* [ ] DrawText
+* [ ] GetDC
+* [ ] GetDesc
+* [ ] GetDevice
+* [ ] GetGlyphData
+* [ ] GetTextMetrics
+* [ ] OnLostDevice
+* [ ] OnResetDevice
+* [ ] PreloadCharacters
+* [ ] PreloadGlyphs
+* [ ] PreloadText
 
 # Textures
 * [ ] D3DXCheckCubeTextureRequirements
@@ -177,29 +250,122 @@
 * [ ] D3DXSaveVolumeToFile
 * [ ] D3DXSaveVolumeToFileInMemory
 
-# Effects9
-Depends on General
+# Effects
+Depends on: Core
 * [ ] file format
-  * [ ] Text
-  * [ ] Binary
-* [ ] Standard Annotations and Semantics
+  * [ ] text
+  * [ ] binary
+* [ ] standard annotations and semantics
 * [ ] D3DXCreateEffect
 * [ ] D3DXCreateEffectEx
 * [ ] D3DXCreateEffectCompiler
 * [ ] D3DXCreateEffectCompilerFromFile
 * [ ] D3DXCreateEffectCompilerFromResource
 * [ ] D3DXCreateEffectFromFile
+  * [x] pDevice
+  * [x] pSrcFile
+  * [ ] pDefines
+  * [ ] pInclude
+  * [ ] Flags
+  * [ ] pPool
+  * [x] ppEffect
+  * [x] ppCompilationErrors
 * [ ] D3DXCreateEffectFromFileEx
+* [ ] D3DXCreateEffectFromResource
 * [ ] D3DXCreateEffectFromResourceEx
 * [ ] D3DXCreateEffectPool
 * [ ] D3DXDisassembleEffect
 
 ## ID3DXBaseEffect
-## ID3DXEffect
-Depends on ID3DXBaseEffect
+- [ ] GetAnnotation
+- [ ] GetAnnotationByName
+- [ ] GetBool
+- [ ] GetBoolArray
+- [ ] GetDesc
+  - [ ] `Creator`
+  - [ ] `Parameters`
+  - [x] `Techniques`
+  - [ ] `Functions`
+- [ ] GetFloat
+- [ ] GetFloatArray
+- [ ] GetFunction
+- [ ] GetFunctionByName
+- [ ] GetFunctionDesc
+- [ ] GetInt
+- [ ] GetIntArray
+- [ ] GetMatrix
+- [ ] GetMatrixArray
+- [ ] GetMatrixPointerArray
+- [ ] GetMatrixTranspose
+- [ ] GetMatrixTransposeArray
+- [ ] GetMatrixTransposePointerArray
+- [ ] GetParameter
+- [ ] GetParameterByName
+- [ ] GetParameterBySemantic
+- [ ] GetParameterDesc
+- [ ] GetParameterElement
+- [ ] GetPass
+- [ ] GetPassByName
+- [ ] GetPassDesc
+- [ ] GetPixelShader
+- [x] GetString
+- [x] GetTechnique
+- [ ] GetTechniqueByName
+- [ ] GetTechniqueDesc
+  - [ ] Name
+  - [x] Passes
+  - [ ] Annotations
+- [ ] GetTexture
+- [ ] GetValue
+- [ ] GetVector
+- [ ] GetVectorArray
+- [ ] GetVertexShader
+- [ ] SetArrayRange
+- [ ] SetBool
+- [ ] SetBoolArray
+- [ ] SetFloat
+- [ ] SetFloatArray
+- [ ] SetInt
+- [ ] SetIntArray
+- [ ] SetMatrix
+- [ ] SetMatrixArray
+- [ ] SetMatrixPointerArray
+- [ ] SetMatrixTranspose
+- [ ] SetMatrixTransposeArray
+- [ ] SetMatrixTransposePointerArray
+- [x] SetString
+- [x] SetTexture
+- [ ] SetValue
+- [ ] SetVector
+- [ ] SetVectorArray
 
-## ID3DXEffectCompiler
-Depends on ID3DXBaseEffect
+## ID3DXEffect : ID3DXBaseEffect
+- [ ] ApplyParameterBlock
+- [ ] Begin
+  - [ ] pPasses
+  - [ ] Flags
+- [ ] BeginParameterBlock
+- [x] BeginPass
+- [ ] CloneEffect
+- [ ] CommitChanges
+- [ ] DeleteParameterBlock
+- [x] End
+- [ ] EndParameterBlock
+- [x] EndPass
+- [ ] FindNextValidTechnique
+- [ ] GetCurrentTechnique
+- [ ] GetDevice
+- [ ] GetPool
+- [ ] GetStateManager
+- [ ] IsParameterUsed
+- [x] OnLostDevice
+- [x] OnResetDevice
+- [ ] SetRawValue
+- [ ] SetStateManager
+- [x] SetTechnique
+- [x] ValidateTechnique
+
+## ID3DXEffectCompiler : ID3DXBaseEffect
 * [ ] CompileEffect
 * [ ] CompileShader
 * [ ] GetLiteral
@@ -208,6 +374,24 @@ Depends on ID3DXBaseEffect
 ## ID3DXEffectPool
 
 ## ID3DXEffectStateManager
+* [ ] LightEnable
+* [ ] SetFVF
+* [ ] SetLight
+* [ ] SetMaterial
+* [ ] SetNPatchMode
+* [ ] SetPixelShader
+* [ ] SetPixelShaderConstantB
+* [ ] SetPixelShaderConstantF
+* [ ] SetPixelShaderConstantI
+* [ ] SetRenderState
+* [ ] SetSamplerState
+* [ ] SetTexture
+* [ ] SetTextureStageState
+* [ ] SetTransform
+* [ ] SetVertexShader
+* [ ] SetVertexShaderConstantB
+* [ ] SetVertexShaderConstantF
+* [ ] SetVertexShaderConstantI
 
 ## ID3DXInclude
 * [ ] Close
