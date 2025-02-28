@@ -1,3 +1,9 @@
+This page tracks which Direct3D 9 API functions and interfaces have their
+functionality implemented in the Basalt gfx API and d3d9 backend.
+
+~~Strikethrough text~~ signals that this functionality won't be made accessible
+through the gfx API.
+
 # Functions
 * [ ] D3DPERF_BeginEvent
 * [ ] D3DPERF_EndEvent
@@ -8,7 +14,8 @@
 * [x] ~~D3DPERF_SetRegion~~
 * [x] Direct3DCreate9
 
-# IDirect3D9
+# Interfaces
+## IDirect3D9
 * [ ] CheckDepthStencilMatch
   * [x] Adapter
   * [x] DeviceType
@@ -147,14 +154,14 @@
     * [ ] D3DFMT_DXT4
     * [ ] D3DFMT_DXT5
     * [ ] D3DFMT_D16_LOCKABLE
-    * [ ] D3DFMT_D32
-    * [ ] D3DFMT_D15S1
+    * [x] D3DFMT_D32
+    * [x] D3DFMT_D15S1
     * [x] D3DFMT_D24S8
     * [x] D3DFMT_D24X8
-    * [ ] D3DFMT_D24X4S4
+    * [x] D3DFMT_D24X4S4
     * [x] D3DFMT_D16
     * [ ] D3DFMT_D32F_LOCKABLE
-    * [ ] D3DFMT_D24FS8
+    * [x] D3DFMT_D24FS8
     * [ ] D3DFMT_L16
     * [x] ~~D3DFMT_VERTEXDATA~~
     * [x] ~~D3DFMT_INDEX16~~
@@ -245,21 +252,21 @@
     * [x] D3DMULTISAMPLE_NONE
     * [ ] D3DMULTISAMPLE_NONMASKABLE
     * [x] D3DMULTISAMPLE_2_SAMPLES
-    * [ ] D3DMULTISAMPLE_3_SAMPLES
+    * [x] D3DMULTISAMPLE_3_SAMPLES
     * [x] D3DMULTISAMPLE_4_SAMPLES
-    * [ ] D3DMULTISAMPLE_5_SAMPLES
-    * [ ] D3DMULTISAMPLE_6_SAMPLES
-    * [ ] D3DMULTISAMPLE_7_SAMPLES
+    * [x] D3DMULTISAMPLE_5_SAMPLES
+    * [x] D3DMULTISAMPLE_6_SAMPLES
+    * [x] D3DMULTISAMPLE_7_SAMPLES
     * [x] D3DMULTISAMPLE_8_SAMPLES
-    * [ ] D3DMULTISAMPLE_9_SAMPLES
-    * [ ] D3DMULTISAMPLE_10_SAMPLES
-    * [ ] D3DMULTISAMPLE_11_SAMPLES
-    * [ ] D3DMULTISAMPLE_12_SAMPLES
-    * [ ] D3DMULTISAMPLE_13_SAMPLES
-    * [ ] D3DMULTISAMPLE_14_SAMPLES
-    * [ ] D3DMULTISAMPLE_15_SAMPLES
-    * [ ] D3DMULTISAMPLE_16_SAMPLES
-  * [ ] qQualityLevels
+    * [x] D3DMULTISAMPLE_9_SAMPLES
+    * [x] D3DMULTISAMPLE_10_SAMPLES
+    * [x] D3DMULTISAMPLE_11_SAMPLES
+    * [x] D3DMULTISAMPLE_12_SAMPLES
+    * [x] D3DMULTISAMPLE_13_SAMPLES
+    * [x] D3DMULTISAMPLE_14_SAMPLES
+    * [x] D3DMULTISAMPLE_15_SAMPLES
+    * [x] D3DMULTISAMPLE_16_SAMPLES
+  * [x] ~~qQualityLevels~~
 * [x] CheckDeviceType
   * [x] DeviceType
     * [x] ~~D3DDEVTYPE_NULLREF~~
@@ -268,53 +275,82 @@
 * [ ] CreateDevice
   * [x] Adapter
   * [x] DeviceType
-    * [x] ~~D3DDEVTYPE_NULLREF~~
-    * [x] ~~D3DDEVTYPE_REF~~
-    * [x] ~~D3DDEVTYPE_SW~~
+    * [x] ~~`D3DDEVTYPE_NULLREF`~~
+    * [x] ~~`D3DDEVTYPE_REF`~~
+    * [x] ~~`D3DDEVTYPE_SW`~~
   * [x] hFocusWindow
   * [ ] BehaviorFlags
-    * [ ] D3DCREATE_FPU_PRESERVE
-    * [ ] D3DCREATE_MULTITHREADED
-    * [ ] D3DCREATE_PUREDEVICE
-    * [x] ~~D3DCREATE_SOFTWARE_VERTEXPROCESSING~~
-    * [x] D3DCREATE_HARDWARE_VERTEXPROCESSING
-    * [x] ~~D3DCREATE_MIXED_VERTEXPROCESSING~~
-    * [x] D3DCREATE_DISABLE_DRIVER_MANAGEMENT
-    * [ ] D3DCREATE_ADAPTERGROUP_DEVICE
-    * [ ] D3DCREATE_DISABLE_DRIVER_MANAGEMENT_EX
-    * [ ] D3DCREATE_NOWINDOWCHANGES
+    * [x] ~~`D3DCREATE_FPU_PRESERVE`~~
+    * [ ] `D3DCREATE_MULTITHREADED`
+    * [ ] `D3DCREATE_PUREDEVICE`
+    * [x] ~~`D3DCREATE_SOFTWARE_VERTEXPROCESSING`~~
+    * [x] `D3DCREATE_HARDWARE_VERTEXPROCESSING`
+    * [x] ~~`D3DCREATE_MIXED_VERTEXPROCESSING`~~
+    * [x] ~~`D3DCREATE_DISABLE_DRIVER_MANAGEMENT`~~
+    * [ ] `D3DCREATE_ADAPTERGROUP_DEVICE`
+    * [x] ~~`D3DCREATE_DISABLE_DRIVER_MANAGEMENT_EX`~~
+    * [ ] `D3DCREATE_NOWINDOWCHANGES`
   * [ ] pPresentationParameters
-    * [ ] BackBufferWidth
-    * [ ] BackBufferHeight
+    * [x] BackBufferWidth
+    * [x] BackBufferHeight
     * [x] BackBufferFormat
     * [ ] BackBufferCount
     * [ ] MultiSampleType
-    * [ ] MultiSampleQuality
+      * [x] `D3DMULTISAMPLE_NONE`
+      * [ ] `D3DMULTISAMPLE_NONMASKABLE`
+      * [x] `D3DMULTISAMPLE_2_SAMPLES`
+      * [x] `D3DMULTISAMPLE_3_SAMPLES`
+      * [x] `D3DMULTISAMPLE_4_SAMPLES`
+      * [x] `D3DMULTISAMPLE_5_SAMPLES`
+      * [x] `D3DMULTISAMPLE_6_SAMPLES`
+      * [x] `D3DMULTISAMPLE_7_SAMPLES`
+      * [x] `D3DMULTISAMPLE_8_SAMPLES`
+      * [x] `D3DMULTISAMPLE_9_SAMPLES`
+      * [x] `D3DMULTISAMPLE_10_SAMPLES`
+      * [x] `D3DMULTISAMPLE_11_SAMPLES`
+      * [x] `D3DMULTISAMPLE_12_SAMPLES`
+      * [x] `D3DMULTISAMPLE_13_SAMPLES`
+      * [x] `D3DMULTISAMPLE_14_SAMPLES`
+      * [x] `D3DMULTISAMPLE_15_SAMPLES`
+      * [x] `D3DMULTISAMPLE_16_SAMPLES`
+    * [x] ~~MultiSampleQuality~~
     * [ ] SwapEffect
+      * [x] `D3DSWAPEFFECT_DISCARD`
+      * [ ] `D3DSWAPEFFECT_FLIP`
+      * [ ] `D3DSWAPEFFECT_COPY`
     * [x] hDeviceWindow
     * [x] Windowed
     * [x] EnableAutoDepthStencil
     * [ ] AutoDepthStencilFormat
+      * [ ] `D3DFMT_D16_LOCKABLE`
+      * [x] `D3DFMT_D32`
+      * [x] `D3DFMT_D15S1`
+      * [x] `D3DFMT_D24S8`
+      * [x] `D3DFMT_D24X8`
+      * [x] `D3DFMT_D24X4S4`
+      * [x] `D3DFMT_D16`
+      * [ ] `D3DFMT_D32F_LOCKABLE`
+      * [x] `D3DFMT_D24FS8`
     * [ ] Flags
+      * [ ] `D3DPRESENTFLAG_LOCKABLE_BACKBUFFER`
+      * [x] `D3DPRESENTFLAG_DISCARD_DEPTHSTENCIL`
+      * [ ] `D3DPRESENTFLAG_DEVICECLIP`
+      * [x] ~~`D3DPRESENTFLAG_VIDEO`~~
     * [x] FullScreen_RefreshRateInHz
     * [ ] PresentationInterval
-  * [x] ppReturnedDeviceInterface
+      * [ ] `D3DPRESENT_INTERVAL_DEFAULT`
+      * [x] `D3DPRESENT_INTERVAL_ONE`
+      * [ ] `D3DPRESENT_INTERVAL_TWO`
+      * [ ] `D3DPRESENT_INTERVAL_THREE`
+      * [ ] `D3DPRESENT_INTERVAL_FOUR`
+      * [ ] `D3DPRESENT_INTERVAL_IMMEDIATE`
 * [x] EnumAdapterModes
 * [x] GetAdapterCount
 * [x] GetAdapterDisplayMode
-* [ ] GetAdapterIdentifier
-  * [x] Adapter
+* [x] GetAdapterIdentifier
   * [x] ~~Flags~~
-  * [ ] pIdentifier
-    * [x] Driver
-    * [x] Description
-    * [ ] DeviceName
-    * [x] DriverVersion
-    * [ ] VendorId
-    * [ ] DeviceId
-    * [ ] SubSysId
-    * [ ] Revision
-    * [ ] DeviceIdentifier
+  * [x] pIdentifier
+    * [x] ~~DeviceName~~
     * [x] ~~WHQLLevel~~
 * [x] GetAdapterModeCount
 * [ ] GetAdapterMonitor
@@ -581,7 +617,7 @@
   * [ ] MaxPixelShader30InstructionSlots
 * [x] ~~RegisterSoftwareDevice~~
 
-# IDirect3DDevice9
+## IDirect3DDevice9
 * [x] BeginScene
 * [ ] BeginStateBlock
 * [ ] Clear
@@ -691,6 +727,7 @@
 * [x] ~~GetStreamSource~~
 * [x] ~~GetStreamSourceFreq~~
 * [ ] GetSwapChain
+  * [ ] iSwapChain
 * [x] ~~GetTexture~~
 * [x] ~~GetTextureStageState~~
 * [x] ~~GetTransform~~
@@ -705,6 +742,59 @@
 * [x] ~~Present~~
 * [ ] ProcessVertices
 * [ ] Reset
+  * [x] BackBufferWidth
+  * [x] BackBufferHeight
+  * [x] BackBufferFormat
+  * [ ] BackBufferCount
+  * [ ] MultiSampleType
+    * [x] D3DMULTISAMPLE_NONE
+    * [ ] D3DMULTISAMPLE_NONMASKABLE
+    * [x] D3DMULTISAMPLE_2_SAMPLES
+    * [x] D3DMULTISAMPLE_3_SAMPLES
+    * [x] D3DMULTISAMPLE_4_SAMPLES
+    * [x] D3DMULTISAMPLE_5_SAMPLES
+    * [x] D3DMULTISAMPLE_6_SAMPLES
+    * [x] D3DMULTISAMPLE_7_SAMPLES
+    * [x] D3DMULTISAMPLE_8_SAMPLES
+    * [x] D3DMULTISAMPLE_9_SAMPLES
+    * [x] D3DMULTISAMPLE_10_SAMPLES
+    * [x] D3DMULTISAMPLE_11_SAMPLES
+    * [x] D3DMULTISAMPLE_12_SAMPLES
+    * [x] D3DMULTISAMPLE_13_SAMPLES
+    * [x] D3DMULTISAMPLE_14_SAMPLES
+    * [x] D3DMULTISAMPLE_15_SAMPLES
+    * [x] D3DMULTISAMPLE_16_SAMPLES
+  * [x] ~~MultiSampleQuality~~
+  * [ ] SwapEffect
+    * [x] `D3DSWAPEFFECT_DISCARD`
+    * [ ] `D3DSWAPEFFECT_FLIP`
+    * [ ] `D3DSWAPEFFECT_COPY`
+  * [x] hDeviceWindow
+  * [x] Windowed
+  * [x] EnableAutoDepthStencil
+  * [ ] AutoDepthStencilFormat
+    * [ ] `D3DFMT_D16_LOCKABLE`
+    * [x] `D3DFMT_D32`
+    * [x] `D3DFMT_D15S1`
+    * [x] `D3DFMT_D24S8`
+    * [x] `D3DFMT_D24X8`
+    * [x] `D3DFMT_D24X4S4`
+    * [x] `D3DFMT_D16`
+    * [ ] `D3DFMT_D32F_LOCKABLE`
+    * [x] `D3DFMT_D24FS8`
+  * [ ] Flags
+    * [ ] `D3DPRESENTFLAG_LOCKABLE_BACKBUFFER`
+    * [x] `D3DPRESENTFLAG_DISCARD_DEPTHSTENCIL`
+    * [ ] `D3DPRESENTFLAG_DEVICECLIP`
+    * [x] ~~`D3DPRESENTFLAG_VIDEO`~~
+  * [x] FullScreen_RefreshRateInHz
+  * [ ] PresentationInterval
+    * [ ] `D3DPRESENT_INTERVAL_DEFAULT`
+    * [x] `D3DPRESENT_INTERVAL_ONE`
+    * [ ] `D3DPRESENT_INTERVAL_TWO`
+    * [ ] `D3DPRESENT_INTERVAL_THREE`
+    * [ ] `D3DPRESENT_INTERVAL_FOUR`
+    * [ ] `D3DPRESENT_INTERVAL_IMMEDIATE`
 * [ ] SetClipPlane
 * [ ] SetClipStatus
 * [ ] SetCurrentTexturePalette
@@ -987,12 +1077,65 @@
 * [ ] UpdateTexture
 * [ ] ValidateDevice
 
-# IDirect3DSwapChain9
+## IDirect3DSwapChain9
 * [ ] GetBackBuffer
 * [ ] GetDevice
 * [ ] GetDisplayMode
 * [ ] GetFrontBufferData
 * [ ] GetPresentParameters
+  * [x] BackBufferWidth
+  * [x] BackBufferHeight
+  * [x] BackBufferFormat
+  * [ ] BackBufferCount
+  * [ ] MultiSampleType
+    * [x] D3DMULTISAMPLE_NONE
+    * [ ] D3DMULTISAMPLE_NONMASKABLE
+    * [x] D3DMULTISAMPLE_2_SAMPLES
+    * [x] D3DMULTISAMPLE_3_SAMPLES
+    * [x] D3DMULTISAMPLE_4_SAMPLES
+    * [x] D3DMULTISAMPLE_5_SAMPLES
+    * [x] D3DMULTISAMPLE_6_SAMPLES
+    * [x] D3DMULTISAMPLE_7_SAMPLES
+    * [x] D3DMULTISAMPLE_8_SAMPLES
+    * [x] D3DMULTISAMPLE_9_SAMPLES
+    * [x] D3DMULTISAMPLE_10_SAMPLES
+    * [x] D3DMULTISAMPLE_11_SAMPLES
+    * [x] D3DMULTISAMPLE_12_SAMPLES
+    * [x] D3DMULTISAMPLE_13_SAMPLES
+    * [x] D3DMULTISAMPLE_14_SAMPLES
+    * [x] D3DMULTISAMPLE_15_SAMPLES
+    * [x] D3DMULTISAMPLE_16_SAMPLES
+  * [x] ~~MultiSampleQuality~~
+  * [ ] SwapEffect
+    * [x] `D3DSWAPEFFECT_DISCARD`
+    * [ ] `D3DSWAPEFFECT_FLIP`
+    * [ ] `D3DSWAPEFFECT_COPY`
+  * [x] hDeviceWindow
+  * [x] Windowed
+  * [x] EnableAutoDepthStencil
+  * [ ] AutoDepthStencilFormat
+    * [ ] `D3DFMT_D16_LOCKABLE`
+    * [x] `D3DFMT_D32`
+    * [x] `D3DFMT_D15S1`
+    * [x] `D3DFMT_D24S8`
+    * [x] `D3DFMT_D24X8`
+    * [x] `D3DFMT_D24X4S4`
+    * [x] `D3DFMT_D16`
+    * [ ] `D3DFMT_D32F_LOCKABLE`
+    * [x] `D3DFMT_D24FS8`
+  * [ ] Flags
+    * [ ] `D3DPRESENTFLAG_LOCKABLE_BACKBUFFER`
+    * [x] `D3DPRESENTFLAG_DISCARD_DEPTHSTENCIL`
+    * [ ] `D3DPRESENTFLAG_DEVICECLIP`
+    * [x] ~~`D3DPRESENTFLAG_VIDEO`~~
+  * [x] FullScreen_RefreshRateInHz
+  * [ ] PresentationInterval
+    * [ ] `D3DPRESENT_INTERVAL_DEFAULT`
+    * [x] `D3DPRESENT_INTERVAL_ONE`
+    * [ ] `D3DPRESENT_INTERVAL_TWO`
+    * [ ] `D3DPRESENT_INTERVAL_THREE`
+    * [ ] `D3DPRESENT_INTERVAL_FOUR`
+    * [ ] `D3DPRESENT_INTERVAL_IMMEDIATE`
 * [ ] GetRasterStatus
 * [ ] Present
   * [ ] pSourceRect
@@ -1000,8 +1143,10 @@
   * [x] ~~hDestWindowOverride~~
   * [ ] pDirtyRegion
   * [ ] dwFlags
+    * [ ] `D3DPRESENT_DONOTWAIT`
+    * [x] ~~`D3DPRESENT_LINEAR_CONTENT`~~
 
-# IDirect3DResource9
+## IDirect3DResource9
 * [ ] FreePrivateData
 * [ ] GetDevice
 * [ ] GetPriority
@@ -1011,7 +1156,7 @@
 * [ ] SetPriority
 * [ ] SetPrivateData
 
-# IDirect3DSurface9
+## IDirect3DSurface9
 * [ ] GetContainer
 * [ ] GetDC
 * [ ] GetDesc
@@ -1019,7 +1164,7 @@
 * [ ] ReleaseDC
 * [ ] UnlockRect
 
-# IDirect3DBaseTexture9
+## IDirect3DBaseTexture9
 * [ ] GenerateMipSubLevels
 * [ ] GetAutGenFilterType
 * [ ] GetLevelCount
@@ -1027,14 +1172,14 @@
 * [ ] SetAutGenFilterType
 * [ ] SetLOD
 
-# IDirect3DTexture9
+## IDirect3DTexture9
 * [ ] AddDirtyRect
 * [ ] GetLevelDesc
 * [ ] GetSurfaceLevel
 * [ ] LockRect
 * [ ] UnlockRect
 
-# IDirect3DVertexBuffer9
+## IDirect3DVertexBuffer9
 * [x] GetDesc
 * [ ] Lock
   * [x] OffsetToLock
@@ -1048,7 +1193,7 @@
     * [ ] `D3DLOCK_READONLY`
 * [x] Unlock
 
-# IDirect3DIndexBuffer9
+## IDirect3DIndexBuffer9
 * [x] GetDesc
 * [ ] Lock
   * [x] OffsetToLock
@@ -1062,23 +1207,23 @@
     * [ ] `D3DLOCK_READONLY`
 * [x] Unlock
 
-# IDirect3DCubeTexture9
+## IDirect3DCubeTexture9
 TODO
 
-# IDirect3DVolumeTexture9
+## IDirect3DVolumeTexture9
 TODO
 
-# IDirect3DStateBlock9
+## IDirect3DStateBlock9
 TODO
 
-# IDirect3DQuery9
+## IDirect3DQuery9
 TODO
 
-# IDirect3DVertexDeclaration9
+## IDirect3DVertexDeclaration9
 TODO
 
-# IDirect3DVertexShader9
+## IDirect3DVertexShader9
 TODO
 
-# IDirect3DPixelShader9
+## IDirect3DPixelShader9
 TODO
