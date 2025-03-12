@@ -660,7 +660,6 @@ through the gfx API.
 * [ ] CreateVertexBuffer
   * [x] Length
   * [ ] Usage
-    * [x] `0`
     * [ ] `D3DUSAGE_DONOTCLIP`
     * [ ] `D3DUSAGE_DYNAMIC`
     * [x] ~~`D3DUSAGE_NPATCHES`~~
@@ -670,15 +669,12 @@ through the gfx API.
     * [x] ~~`D3DUSAGE_SOFTWAREPROCESSING`~~
     * [ ] `D3DUSAGE_WRITEONLY`
   * [ ] FVF
-    * [ ] `0`
     * *See SetFVF*
   * [ ] Pool
     * [ ] `D3DPOOL_DEFAULT`
     * [x] `D3DPOOL_MANAGED`
     * [ ] `D3DPOOL_SYSTEMMEM`
     * [x] ~~`D3DPOOL_SCRATCH`~~
-  * [x] ppVertexBuffer
-  * [x] ~~pSharedHandle~~
 * [ ] CreateVertexDeclaration
 * [ ] CreateVertexShader
 * [ ] CreateVolumeTexture
@@ -803,34 +799,33 @@ through the gfx API.
 * [ ] SetDepthStencilSurface
 * [x] ~~SetDialogBoxMode~~
 * [ ] SetFVF
-  * [ ] FVF
-    * [x] `D3DFVF_XYZ`
-    * [x] `D3DFVF_XYZRHW`
-    * [ ] `D3DFVF_XYZB1`
-    * [ ] `D3DFVF_XYZB2`
-    * [ ] `D3DFVF_XYZB3`
-    * [ ] `D3DFVF_XYZB4`
-    * [ ] `D3DFVF_XYZB5`
-    * [ ] `D3DFVF_XYZW`
-    * [x] `D3DFVF_NORMAL`
-    * [x] `D3DFVF_PSIZE`
-    * [x] `D3DFVF_DIFFUSE`
-    * [x] `D3DFVF_SPECULAR`
-    * [x] `D3DFVF_TEX0`
-    * [x] `D3DFVF_TEX1`
-    * [x] `D3DFVF_TEX2`
-    * [x] `D3DFVF_TEX3`
-    * [x] `D3DFVF_TEX4`
-    * [x] `D3DFVF_TEX5`
-    * [x] `D3DFVF_TEX6`
-    * [x] `D3DFVF_TEX7`
-    * [x] `D3DFVF_TEX8`
-    * [x] `D3DFVF_TEXCOORDSIZE1`
-    * [x] `D3DFVF_TEXCOORDSIZE2`
-    * [x] `D3DFVF_TEXCOORDSIZE3`
-    * [x] `D3DFVF_TEXCOORDSIZE4`
-    * [ ] `D3DFVF_LASTBETA_UBYTE4`
-    * [ ] `D3DFVF_LASTBETA_D3DCOLOR`
+  * [x] `D3DFVF_XYZ`
+  * [x] `D3DFVF_XYZRHW`
+  * [ ] `D3DFVF_XYZB1`
+  * [ ] `D3DFVF_XYZB2`
+  * [ ] `D3DFVF_XYZB3`
+  * [ ] `D3DFVF_XYZB4`
+  * [ ] `D3DFVF_XYZB5`
+  * [ ] `D3DFVF_XYZW`
+  * [x] `D3DFVF_NORMAL`
+  * [x] `D3DFVF_PSIZE`
+  * [x] `D3DFVF_DIFFUSE`
+  * [x] `D3DFVF_SPECULAR`
+  * [x] `D3DFVF_TEX0`
+  * [x] `D3DFVF_TEX1`
+  * [x] `D3DFVF_TEX2`
+  * [x] `D3DFVF_TEX3`
+  * [x] `D3DFVF_TEX4`
+  * [x] `D3DFVF_TEX5`
+  * [x] `D3DFVF_TEX6`
+  * [x] `D3DFVF_TEX7`
+  * [x] `D3DFVF_TEX8`
+  * [x] `D3DFVF_TEXCOORDSIZE1`
+  * [x] `D3DFVF_TEXCOORDSIZE2`
+  * [x] `D3DFVF_TEXCOORDSIZE3`
+  * [x] `D3DFVF_TEXCOORDSIZE4`
+  * [ ] `D3DFVF_LASTBETA_UBYTE4`
+  * [ ] `D3DFVF_LASTBETA_D3DCOLOR`
 * [ ] SetGammaRamp
 * [x] SetIndices
 * [x] SetLight
@@ -914,7 +909,7 @@ through the gfx API.
     * [ ] `D3DRS_WRAP7`
     * [ ] `D3DRS_CLIPPING`
     * [x] `D3DRS_LIGHTING`
-    * [ ] `D3DRS_AMBIENT`
+    * [x] `D3DRS_AMBIENT`
     * [x] `D3DRS_FOGVERTEXMODE`
     * [x] `D3DRS_COLORVERTEX`
     * [ ] `D3DRS_LOCALVIEWER`
@@ -1010,8 +1005,6 @@ through the gfx API.
 * [x] ~~SetSoftwareVertexProcessing~~
 * [ ] SetStreamSource
   * [ ] StreamNumber
-    * [x] `0`
-    * [ ] others
   * [x] pStreamData
   * [x] OffsetInBytes
   * [ ] Stride
@@ -1050,20 +1043,18 @@ through the gfx API.
     * [x] `D3DTSS_RESULTARG`
     * [x] `D3DTSS_CONSTANT`
 * [ ] SetTransform
-  * [ ] State
-    * [x] `D3DTS_VIEW`
-    * [x] `D3DTS_PROJECTION`
-    * [x] `D3DTS_TEXTURE0`
-    * [x] `D3DTS_TEXTURE1`
-    * [x] `D3DTS_TEXTURE2`
-    * [x] `D3DTS_TEXTURE3`
-    * [x] `D3DTS_TEXTURE4`
-    * [x] `D3DTS_TEXTURE5`
-    * [x] `D3DTS_TEXTURE6`
-    * [x] `D3DTS_TEXTURE7`
-    * [x] `D3DTS_WORLDMATRIX` (0)
-    * [ ] `D3DTS_WORLDMATRIX` (1-255)
-  * [x] pMatrix
+  * [x] `D3DTS_VIEW`
+  * [x] `D3DTS_PROJECTION`
+  * [x] `D3DTS_TEXTURE0`
+  * [x] `D3DTS_TEXTURE1`
+  * [x] `D3DTS_TEXTURE2`
+  * [x] `D3DTS_TEXTURE3`
+  * [x] `D3DTS_TEXTURE4`
+  * [x] `D3DTS_TEXTURE5`
+  * [x] `D3DTS_TEXTURE6`
+  * [x] `D3DTS_TEXTURE7`
+  * [x] `D3DTS_WORLDMATRIX` (0)
+  * [ ] `D3DTS_WORLDMATRIX` (1-255)
 * [ ] SetVertexDeclaration
 * [ ] SetVertexShader
 * [ ] SetVertexShaderConstantB
@@ -1180,7 +1171,13 @@ through the gfx API.
 * [ ] UnlockRect
 
 ## IDirect3DVertexBuffer9
-* [x] GetDesc
+* [ ] GetDesc
+  * [x] ~~Format~~
+  * [x] ~~Type~~
+  * [ ] Usage
+  * [ ] Pool
+  * [ ] Size
+  * [ ] FVF
 * [ ] Lock
   * [x] OffsetToLock
   * [x] SizeToLock
